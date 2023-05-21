@@ -1,2 +1,3 @@
-Welcome to the pokebot-bizhawk wiki!
-WIP
+Instructions to set up bot go here.
+
+Coming soon™
