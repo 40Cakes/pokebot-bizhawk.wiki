@@ -15,9 +15,9 @@ This bot is attempting a **Professor Oak/Living Shiny Dex challenge** in Pokémo
 
 - `!faq` - Will link you to this page!
 - `!target` - responds with the current shiny target
-- `!guide` - Mewlax's Pokemon Emerald Prof. Oak guide: https://docs.google.com/document/d/1cn5awGNEVZx3wuv-2EsIn3e746RfH5-Spm7mnP-_PxU
-- `!map` - Map of Pokemon Emerald (click on a location to view spawn rates): https://pkmnmap.com/
-- `!shiny_value` or `!sv` - https://bulbapedia.bulbagarden.net/wiki/Personality_value#Shininess
+- `!guide` - [https://docs.google.com/document/d/1cn5awGNEVZx3wuv-2EsIn3e746RfH5-Spm7mnP-_PxU](Mewlax's Pokemon Emerald Prof. Oak guide)
+- `!map` - [Map of Pokemon Emerald](https://pkmnmap.com/) (click on a location to view spawn rates): 
+- `!shiny_value` or `!sv` - [Bulbapedia page](https://bulbapedia.bulbagarden.net/wiki/Personality_value#Shininess)
 - `!download` - Currently links to the Discord #download channel, it will move to this GitHub repo in the future
 - `!discord` - https://discord.gg/CXQDjGSeyV
 - `!twitter` - https://twitter.com/40_Cakes
