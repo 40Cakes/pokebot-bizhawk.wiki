@@ -1,0 +1,91 @@
+# ✨ Shiny Hunting Bot ✨ Stream FAQ
+
+This page contains answers to questions frequently asked in the live chat of the stream, for any questions about or help with running the bot for yourself should probably be asked in the `#bot-support❓` channel of [the Discord server](https://discord.com/invite/CXQDjGSeyV).
+
+## I have no idea what's happening!
+
+A basic explanation of what this bot is doing. This is covered in [the explanation video](https://www.youtube.com/watch?v=6kA1_-FhnAQ) in more detail, but if you stumbled on the livestream and have no idea what’s going on then here’s the short version.
+
+This bot is attempting a **Professor Oak/Living Shiny Dex challenge** in Pokémon Emerald. TL;DR this means obtaining one of every single Pokémon as soon as it's available, all of which must be shiny. A breakdown of all of the challenges being mixed together here is that:
+- A **Professor Oak challenge** requires you to obtain one of every single Pokémon available to you before you can fight the next Gym leader(/the League) and continue with the game. This means catching one of each Pokémon available and evolving it as far as it can go - Pokémon that require items to evolve that we can’t get yet will be evolved as soon as the item becomes available.
+- A **Living Dex** means having one of every single Pokémon in your boxes - if a Pokémon can evolve, you will need one of each. For example, you will need 3 Ralts: one to stay as a Ralts, one to evolve into a Kirlia, and a third and final one to evolve into a Gardevoir. _(Gallade doesn’t exist in Gen III, before anyone asks)_ 
+- As this is a **Shiny Dex**, every single one of these Pokémon also has to be shiny. A shiny Pokémon is a rare version of a Pokémon with different colours than normal and a special sparkling animation when sent into battle. In Emerald, there is a 1 in 8,192 chance for a Pokémon to be shiny.
+
+## Glossary of Terms (or: “What does X mean?”)
+
+Words and acronyms people often ask about. See the Overlay Guide section for explanations of everything on the screen. 
+
+- ### Phase
+  - A term used by shiny hunters to refer to the amount of Pokémon encountered since the last shiny Pokémon. 
+For example, if you were trying to find a shiny Lotad, and after 8,931 encounters you found a shiny Wurmple, you have now ‘phased’ and the counter is reset to zero.
+
+- ### SV
+  - The **SV** (short for **Shiny Value**) of a Pokémon is a number between 0 and 65,535 calculated for every Pokémon you encounter in the game. If this number is less than 8, the Pokémon will be shiny!
+  - In Generation VI and later, this is doubled and any number less than 16 will be shiny.
+
+- ### TID and SID
+  - Your **TID** and **SID** (short for **Trainer ID** and **Secret ID**) are numbers assigned to you at the start of the game. These are two of the three numbers that the game uses in its calculations to decide if a wild Pokémon is shiny or not. ([Bulbapedia Page](https://bulbapedia.bulbagarden.net/wiki/Trainer_ID_number))
+
+- ### PID
+  - Short for Personality ID, this is a number the game creates and assigns when generating a Pokémon. This determines different properties of the Pokémon, such as gender, nature and ability. Most importantly, this is one of the three numbers used to decide if a Pokémon is shiny or not.
+([Bulbapedia Page](https://bulbapedia.bulbagarden.net/wiki/Personality_value))
+
+## Overlay Guide
+
+The stream overlay contains a lot of information and it can be hard to know what’s going on. This section explains what everything on the overlay is, and how to find the information you’re looking for.
+
+Coming soon™
+
+## F.A.Qs
+### What is the bot currently looking for?
+
+The chat command `!target` in chat will respond with the Pokémon currently being searched for and its encounter rate.
+
+### What does the bot need to get?
+
+A list of Pokémon the bot needs to catch before the next badge is in the description. The top left panel of the stream overlay also displays every Pokémon in this part of the challenge, how many it has caught and how many more it needs.
+
+[A full guide](https://docs.google.com/document/d/1cn5awGNEVZx3wuv-2EsIn3e746RfH5-Spm7mnP-_PxU/edit) to the **Emerald Professor Oak’s Challenge** can also be found in the description. This lays out each section, which Pokémon will need to be caught and evolved in it, and any Pokémon that we can’t evolve yet, but will need to later.
+
+### What happens when the bot encounters a shiny?
+
+The bot will first have Breloom put the Pokémon to sleep with Spore. Then, it will throw balls until it catches it.
+
+### Does the bot catch extra shiny Pokémon it encounters?
+
+Yes, the bot catches every shiny, not just the ones it needs.
+
+### What if the bot runs out of box space? / What will you do with the extra shinies?
+
+Extra Pokémon in boxes will be transferred to another save file via save editing once the boxes start to get full. What happens to them after that is undecided.
+
+### Will the bot do trade evolutions?
+
+No.
+
+### Will the bot use RNG Manipulation?
+
+No. 
+
+### How does the bot reset for shiny starters?
+
+The bot waits for a new, untested frame when resetting for shiny starters.
+
+### Will the bot use emulator speedup/throttling?
+
+No. ​Some people in the Discord run the bot unthrottled, but we obey the laws of time and physics in this stream.
+
+### Will the bot hunt event Pokémon like Latias/Latios?
+
+Yes. These will be done at the end of the challenge.
+
+### Why is there a non-shiny Breloom?
+
+When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour. For this reason, a non-shiny Breloom is used.
+
+### Can those decorative Pokémon in the background be shiny?
+
+Yes!
+
+### How long is Seedot going to take?
+![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
