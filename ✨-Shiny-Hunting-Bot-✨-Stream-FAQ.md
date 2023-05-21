@@ -90,9 +90,9 @@ No. ​Some people in the Discord run the bot unthrottled, but we obey the laws 
 
 Yes. These will be done at the end of the challenge.
 
-### Why is there a non-shiny Breloom?
+### Why is there a non-shiny Breloom named B?
 
-When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour. For this reason, a non-shiny Breloom is used.
+When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour. The same goes for names, the longer the name the longer each encounter becomes. For this reason, a non-shiny Breloom with a single-character name is used.
 
 ### Can those decorative Pokémon in the background be shiny?
 
