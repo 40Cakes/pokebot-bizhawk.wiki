@@ -4,7 +4,7 @@ This page contains answers to questions frequently asked in the live chat of the
 
 ## I have no idea what's happening!
 
-A basic explanation of what this bot is doing. This is covered in [the explanation video](https://www.youtube.com/watch?v=6kA1_-FhnAQ) in more detail, but if you stumbled on the livestream and have no idea what’s going on then here’s the short version.
+A basic explanation of what this bot is doing is covered in [the explanation video](https://www.youtube.com/watch?v=6kA1_-FhnAQ), but if you stumbled on the livestream and have no idea what’s going on then here’s the short version.
 
 This bot is attempting a **Professor Oak/Living Shiny Dex challenge** in Pokémon Emerald. TL;DR this means obtaining one of every single Pokémon as soon as it's available, all of which must be shiny. A breakdown of all of the challenges being mixed together here is that:
 - A **Professor Oak challenge** requires you to obtain one of every single Pokémon available to you before you can fight the next Gym leader(/the League) and continue with the game. This means catching one of each Pokémon available and evolving it as far as it can go - Pokémon that require items to evolve that we can’t get yet will be evolved as soon as the item becomes available.
@@ -86,7 +86,7 @@ The bot waits for a new, untested frame when resetting for shiny starters.
 
 No. ​Some people in the Discord run the bot unthrottled, but we obey the laws of time and physics in this stream.
 
-### Will the bot hunt event Pokémon like Latias/Latios?
+### Will the bot hunt event Pokémon like Latias/Latios/Mew?
 
 Yes. These will be done at the end of the challenge.
 
