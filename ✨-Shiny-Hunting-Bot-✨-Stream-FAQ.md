@@ -102,7 +102,7 @@ They're just there for decoration, and yes they can be shiny!
 1 in 1,073,741,824
 
 ### What about a shiny with 6 perfect IVs?
-1 in 4,398,046,511,104 for a shiny Pokémon with 6 perfect IVs.
+1 in 4,398,046,511,104
 
 ### How long is Seedot going to take?
 ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
