@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-This page contains answers to questions frequently asked in the live chat of the stream, for any questions about or help with running the bot for yourself should probably be asked in the `#bot-support❓` channel of [the Discord server](https://discord.com/invite/CXQDjGSeyV).
+This page contains answers to questions frequently asked in the live chat of the stream, any questions about or help with running the bot for yourself should probably be asked in the `#bot-support❓` channel of [the Discord server](https://discord.com/invite/CXQDjGSeyV).
 
 ## I have no idea what's happening!
 
