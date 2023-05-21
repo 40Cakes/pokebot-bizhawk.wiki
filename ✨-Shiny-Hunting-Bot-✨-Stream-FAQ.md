@@ -98,5 +98,10 @@ When a shiny Pokémon enters battle, a short sparkle animation is played. Over a
 
 They're just there for decoration, and yes they can be shiny!
 
+### What is the chance of a Pokémon having 6 perfect IVs? What about a shiny with 6 perfect IVs?
+
+1 in 1,073,741,824 for a Pokémon with 6 perfect IVs.
+1 in 4,398,046,511,104 for a shiny Pokémon with 6 perfect IVs.
+
 ### How long is Seedot going to take?
 ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
