@@ -94,9 +94,9 @@ Yes. These will be done at the end of the challenge.
 
 When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour. The same goes for names, the longer the name the longer each encounter becomes. For this reason, a non-shiny Breloom with a single-character name is used.
 
-### Can those decorative Pokémon in the background be shiny?
+### What's with those Pokémon in the background? Can they be shiny?
 
-Yes!
+They're just there for decoration, and yes they can be shiny!
 
 ### How long is Seedot going to take?
 ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
