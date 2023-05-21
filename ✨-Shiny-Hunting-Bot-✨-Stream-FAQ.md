@@ -11,6 +11,16 @@ This bot is attempting a **Professor Oak/Living Shiny Dex challenge** in Pokémo
 - A **Living Dex** means having one of every single Pokémon in your boxes - if a Pokémon can evolve, you will need one of each. For example, you will need 3 Ralts: one to stay as a Ralts, one to evolve into a Kirlia, and a third and final one to evolve into a Gardevoir. _(Gallade doesn’t exist in Gen III, before anyone asks)_ 
 - As this is a **Shiny Dex**, every single one of these Pokémon also has to be shiny. A shiny Pokémon is a rare version of a Pokémon with different colours than normal and a special sparkling animation when sent into battle. In Emerald, there is a 1 in 8,192 chance for a Pokémon to be shiny.
 
+## Helpful chat commands
+
+- `!faq` - Will link you to this page!
+- `!target` - responds with the current shiny target
+- `!guide` - Mewlax's Pokemon Emerald Prof. Oak guide: https://docs.google.com/document/d/1cn5awGNEVZx3wuv-2EsIn3e746RfH5-Spm7mnP-_PxU
+- `!map` - Map of Pokemon Emerald (click on a location to view spawn rates): https://pkmnmap.com/
+- `!shiny_value` or `!sv` - https://bulbapedia.bulbagarden.net/wiki/Personality_value#Shininess
+- `!discord` - https://discord.gg/CXQDjGSeyV
+- `!twitter` - https://twitter.com/40_Cakes
+
 ## Glossary of Terms (or: “What does X mean?”)
 
 Words and acronyms people often ask about. See the Overlay Guide section for explanations of everything on the screen. 
