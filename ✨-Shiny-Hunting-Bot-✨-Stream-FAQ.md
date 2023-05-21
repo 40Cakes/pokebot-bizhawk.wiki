@@ -31,7 +31,7 @@ Words and acronyms people often ask about. See the Overlay Guide section for exp
 For example, if you were trying to find a shiny Lotad, and after 8,931 encounters you found a shiny Wurmple, you have now ‘phased’ and the counter is reset to zero.
 
 - ### SV
-  - The **SV** (short for **Shiny Value**) of a Pokémon is a number between 0 and 65,535 calculated for every Pokémon you encounter in the game. If this number is less than 8, the Pokémon will be shiny! ([Bulbapedia page](https://bulbapedia.bulbagarden.net/wiki/Personality_value#Shininess))
+  - Calculated from a Pokemon's Personality ID (PID), **SV** (short for **Shiny Value**) of a Pokémon is a number between 0 and 65,535. If this number is less than 8, the Pokémon will be shiny! ([Bulbapedia page](https://bulbapedia.bulbagarden.net/wiki/Personality_value#Shininess))
   - In Generation VI and later, this is doubled and any number less than 16 will be shiny.
 
 - ### TID and SID
