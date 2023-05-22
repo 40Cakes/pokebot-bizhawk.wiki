@@ -70,6 +70,14 @@ Yes, the bot catches every shiny, not just the ones it needs.
 
 Extra Pokémon in boxes will be transferred to another save file via save editing once the boxes start to get full. What happens to them after that is undecided.
 
+### What if the bot runs out of Pokéballs?
+
+See the answer to the question below.
+
+### How does the bot have so many items?
+
+Items were farmed with the Pickup ability. ([Pickup ability item table here.](hhttps://bulbapedia.bulbagarden.net/wiki/Pickup_(Ability)#Pok.C3.A9mon_Emerald)
+
 ### Will the bot do trade evolutions?
 
 No.
@@ -79,6 +87,10 @@ No.
 No. 
 
 ### Will the bot use the repel trick?
+
+Yes.
+
+### Will the bot use breeding to hunt Pokémon with low encounter rates?
 
 Yes.
 
@@ -97,6 +109,10 @@ The bot waits for a new, untested frame when resetting for shiny starters.
 ### Why is there a non-shiny Breloom named B?
 
 When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour. The same goes for names, the longer the name the longer each encounter becomes. For this reason, a non-shiny Breloom with a single-character name is used.
+
+### Why is the bot running around the outside of the grass like that?
+
+Because it looks cool.
 
 ### What's with those Pokémon in the background? Can they be shiny?
 
