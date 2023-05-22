@@ -54,7 +54,7 @@ The chat command `!target` in chat will respond with the Pokémon currently bein
 
 ### What does the bot need to get?
 
-A list of Pokémon the bot needs to catch before the next badge is in the description. The top left panel of the stream overlay also displays every Pokémon in this part of the challenge, how many it has caught and how many more it needs.
+A list of Pokémon the bot needs to catch before the next badge is in the description. The top right panel of the stream overlay also displays every Pokémon in this part of the challenge, how many it has caught and how many more it needs. The top of the bottom right panel also has a progress bar until the next badge, and how many badges the bot has accquired.
 
 [A full guide](https://docs.google.com/document/d/1cn5awGNEVZx3wuv-2EsIn3e746RfH5-Spm7mnP-_PxU/edit) to the **Emerald Professor Oak’s Challenge** can also be found in the description. This lays out each section, which Pokémon will need to be caught and evolved in it, and any Pokémon that we can’t evolve yet, but will need to later.
 
