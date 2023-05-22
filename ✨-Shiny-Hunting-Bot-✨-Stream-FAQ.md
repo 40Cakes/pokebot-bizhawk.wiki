@@ -78,6 +78,10 @@ No.
 
 No. 
 
+### Will the bot use the repel trick?
+
+Yes.
+
 ### How does the bot reset for shiny starters?
 
 The bot waits for a new, untested frame when resetting for shiny starters.
