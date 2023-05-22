@@ -76,7 +76,7 @@ See the answer to the question below.
 
 ### How does the bot have so many items?
 
-Items were farmed with the Pickup ability. ([Pickup ability item table here.](hhttps://bulbapedia.bulbagarden.net/wiki/Pickup_(Ability)#Pok.C3.A9mon_Emerald)
+Items were farmed with the Pickup ability. [Pickup ability item table here.](https://bulbapedia.bulbagarden.net/wiki/Pickup_(Ability)#Pok.C3.A9mon_Emerald)
 
 ### Will the bot do trade evolutions?
 
