@@ -82,10 +82,6 @@ No.
 
 Yes.
 
-### How does the bot reset for shiny starters?
-
-The bot waits for a new, untested frame when resetting for shiny starters.
-
 ### Will the bot use emulator speedup/throttling?
 
 No. ​Some people in the Discord run the bot unthrottled, but we obey the laws of time and physics in this stream.
@@ -93,6 +89,10 @@ No. ​Some people in the Discord run the bot unthrottled, but we obey the laws 
 ### Will the bot hunt event Pokémon like Latias/Latios/Mew?
 
 Yes. These will be done at the end of the challenge.
+
+### How does the bot reset for shiny starters?
+
+The bot waits for a new, untested frame when resetting for shiny starters.
 
 ### Why is there a non-shiny Breloom named B?
 
