@@ -36,7 +36,7 @@ For example, if you were trying to find a shiny Lotad, and after 8,931 encounter
   - Your **TID** and **SID** (short for **Trainer ID** and **Secret ID**) are numbers assigned to you at the start of the game. These are two of the three numbers that the game uses in its calculations to decide if a wild Pokémon is shiny or not. ([Bulbapedia Page](https://bulbapedia.bulbagarden.net/wiki/Trainer_ID_number))
 
 - ### PID
-  - Short for Personality ID, this is a number the game creates and assigns when generating a Pokémon. This determines different properties of the Pokémon, such as gender, nature and ability. Most importantly, this is one of the three numbers used to decide if a Pokémon is shiny or not.
+  - Short for **Personality ID**, this is a number the game creates and assigns when generating a Pokémon. This determines different properties of the Pokémon, such as gender, nature and ability. Most importantly, this is one of the three numbers used to decide if a Pokémon is shiny or not.
 ([Bulbapedia Page](https://bulbapedia.bulbagarden.net/wiki/Personality_value))
 
 ## Overlay Guide
