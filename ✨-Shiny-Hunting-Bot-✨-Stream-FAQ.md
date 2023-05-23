@@ -104,6 +104,9 @@ Yes. These will be done at the end of the challenge.
 
 The bot waits for a new, untested frame when resetting for shiny starters.
 
+### When does the bot save?
+The bot saves after it catches a shiny - saving more often isn't necessary since in the event of a crash nothing would be lost.
+
 ### Why is there a non-shiny Breloom named B?
 
 When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour. The same goes for names, the longer the name the longer each encounter becomes. For this reason, a non-shiny Breloom with a single-character name is used.
