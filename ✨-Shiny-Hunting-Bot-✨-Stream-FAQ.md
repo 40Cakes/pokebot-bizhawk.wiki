@@ -28,7 +28,7 @@ This bot is attempting a **Professor Oak's Living Shiny Dex Challenge** in Poké
   - For example, if you were trying to find a shiny Lotad, and after 8,931 encounters you found a shiny Wurmple, you have now ‘**phased**’ and the counter is reset to zero.
 
 - ## SV
-  - Calculated from a Pokémon's Personality ID (PID), a Pokémon's **SV** (or **Shiny Value**) is a number between 0 and 65,535. If this number is less than 8, the Pokémon will be shiny!
+  - Calculated from a Pokémon's Personality ID (PID), a Pokémon's **SV** (or **Shiny Value**) is a number between 0 and 65,535. If this number is **less than 8**, the Pokémon will be shiny!
   - In Generation VI and later, this is doubled and any number less than 16 will be shiny.
   - See the [Bulbapedia page](https://bulbapedia.bulbagarden.net/wiki/Personality_value#Shininess) for more.
 
