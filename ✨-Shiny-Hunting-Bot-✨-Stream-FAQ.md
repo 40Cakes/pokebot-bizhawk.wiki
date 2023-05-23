@@ -140,6 +140,9 @@ Because it's gotten to this point.
 -  ### What are the odds for shiny Seedot?
    - Seedot is a **1% encounter**. This makes the odds of a shiny Seedot **1 in 189,200**.
 
+-  ### Can't you go somewhere else where it's more common?
+   - Even if we weren't forced to hunt on this route because of the rules of the challenge, no. Seedot is a 1% encounter in every single route in the game where it shows up. The same goes for Nuzleaf.
+
 -  ### How long has Seedot taken?
    - Seedot has been hunted non-stop since **1st Feb 2023**. 
    - Seedot hunt encounters are roughly `[whatever the total encounters is] - 141,391`.
