@@ -79,6 +79,9 @@ Answers to questions frequently asked in the live chat of the stream, please che
    - ### How does the bot reset for shiny starters?
      - The bot waits for a new, untested frame when resetting for shiny starters.
 
+   - ### How does the bot hunt for static encounters, like Rayquaza?
+     - The bot uses the run away method that shiny hunters use. Examples of the bot doing this can be found in the `#running-examples` channel of [the Discord](https://discord.com/invite/CXQDjGSeyV).
+
    - ### When does the bot save?
      - The bot saves after it catches a shiny - saving more often isn't necessary since in the event of a crash nothing would be lost.
 
