@@ -70,7 +70,7 @@ Extra Pokémon in boxes will be transferred to another save file via save editin
 
 ### What if the bot runs out of Pokéballs?
 
-See the answer to the question below.
+No way with how many it has, see the answer to the question below for details.
 
 ### How does the bot have so many items?
 
