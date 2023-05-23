@@ -144,8 +144,8 @@ Because it's gotten to this point.
    - Even if we weren't forced to hunt on this route because of the rules of the challenge, no. Seedot is a 1% encounter in every single route in the game where it shows up. The same goes for Nuzleaf.
 
 -  ### How long has Seedot taken?
-   - Seedot has been hunted non-stop since **1st Feb 2023**. 
-   - Seedot hunt encounters are roughly `[whatever the total encounters is] - 141,391`.
+   - Seedot has been hunted non-stop since **20th Feb 2023**. 
+   - Seedot hunt encounters are roughly `[whatever the total encounters is] - 243,406`.
 
 -  ### Why are you hunting just the Seedot and not all the other Pokémon on other routes?
    - After Seedot took a long while, the bot was moved over to other routes to do just that. People complained because they wanted Seedot, so now you're stuck hunting for Seedot until we get one. After we get one Seedot, we'll get the rest of the Pokémon we need before the badge and then get the last Seedot.
