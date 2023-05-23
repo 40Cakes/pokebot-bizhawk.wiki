@@ -116,6 +116,9 @@ Because it looks cool.
 
 They're just there for decoration, and yes they can be shiny!
 
+### What is the chance of a shiny Pokémon in Emerald?
+1 in 8,192
+
 ### What is the chance of a Pokémon having 6 perfect IVs?
 1 in 1,073,741,824
 
