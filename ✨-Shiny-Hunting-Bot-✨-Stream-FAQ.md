@@ -58,7 +58,7 @@ A list of Pokémon the bot needs to catch before the next badge is in the descri
 
 ### What happens when the bot encounters a shiny?
 
-The bot will first have Breloom put the Pokémon to sleep with Spore. Then, it will throw balls until it catches it.
+The bot will first have Breloom put the Pokémon to sleep with Spore. Then, it will throw balls until it catches it. Once the Pokémon has been caught, the bot saves the game.
 
 ### Does the bot catch extra shiny Pokémon it encounters?
 
