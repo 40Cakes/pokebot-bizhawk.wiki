@@ -45,7 +45,7 @@ The stream overlay contains a lot of information and it can be hard to know what
 
 Coming soon™
 
-## F.A.Qs
+## Stream F.A.Qs
 ### What is the bot currently looking for?
 
 The chat command `!target` in chat will respond with the Pokémon currently being searched for and its encounter rate.
@@ -116,6 +116,8 @@ Because it looks cool.
 
 They're just there for decoration, and yes they can be shiny!
 
+## Pokémon F.A.Qs
+
 ### What is the chance of a shiny Pokémon in Emerald?
 1 in 8,192
 
@@ -124,6 +126,20 @@ They're just there for decoration, and yes they can be shiny!
 
 ### What about a shiny with 6 perfect IVs?
 1 in 4,398,046,511,104
+
+## Seedot F.A.Qs
+Because it's gotten to this point.
+
+### What are the odds for shiny Seedot?
+1 in 189,200
+
+### How long has Seedot taken?
+Seedot has been hunted non-stop since 1st Feb 2023. Seedot hunt encounters are roughly whatever the total encounters is -141,391.
+
+### Why are you hunting just the Seedot and not all the other Pokémon on other routes?
+After Seedot took a long while, the bot was moved over to other routes to do just that. People complained because they wanted Seedot, so now you're stuck hunting for Seedot until we get one. After we get one Seedot, we'll get the rest of the Pokémon we need before the badge and then get the last Seedot.
+
+Remember: you did this.
 
 ### How long is Seedot going to take?
 ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
