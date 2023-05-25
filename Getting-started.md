@@ -1,5 +1,3 @@
-# 🛠 THIS PAGE IS A WORK IN PROGRESS AND INCOMPLETE 🛠
-
 This page will walk you through how to set up your own instance of a `pokebot-bizhawk`.
 
 Please follow this guide carefully before asking for help in the `#bot-support❓` channel. If you do need help, please provide a clear and concise description of your issues, along with any screenshots and error logs.
@@ -39,3 +37,12 @@ In  the `pokebot-bizhawk` folder you just extracted and install the required Pyt
 - Option 1: Run `requirements.bat` to automatically install the required Python modules
 - Option 2: Open a terminal in the `pokebot-bizhawk` folder and run `python.exe -m pip install -r .\requirements.txt`
 
+### Step 3: Modifying Config
+Visit [Wiki:Config File](https://github.com/40Cakes/pokebot-bizhawk/wiki/Config-File) to learn how to configure the bot to run in the desired mode (default bot mode: Starter Pokemon soft resets)
+
+### Step 4: Running The Bot
+Set your trainer in the correct location for the `bot_mode` you have set in `config.yml` in step 3
+
+Open the Bizhawk Lua Console (Tools > Lua Console), then go to Script > Open Script and open `bizhawk.lua` from the `pokebot-bizhawk` folder (note: you will lose control of your trainer while `bizhawk.lua` is running, you can pause the Lua script at any time)
+
+Start the bot by running `run.bat` file! (or `python.exe .\bot.py` in a terminal)
