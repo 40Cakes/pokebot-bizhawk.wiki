@@ -6,43 +6,43 @@ Please follow this guide carefully before asking for help in the `#bot-supportâ
 First up, you will need to install a few things:
 
 ### Python
-Download and install the [latest version of Python](https://www.python.org/downloads/) (important: during the install, tick `Add Python to PATH`)
+Download and install the [latest version of Python](https://www.python.org/downloads/) (important: during the install, tick `Add Python to PATH`).
 
 ### Bizhawk (Emulator)
-Download and install [Bizhawk prereqs](https://github.com/TASEmulators/BizHawk-Prereqs/releases) (this includes .NET and other frameworks for Bizhawk to run)
+Download and install [Bizhawk prereqs](https://github.com/TASEmulators/BizHawk-Prereqs/releases) (this includes .NET and other frameworks for Bizhawk to run).
 
-Download and extract [Bizhawk (emulator) **2.9** ](https://github.com/TASEmulators/BizHawk/releases/tag/2.9) (extract this somewhere you will remember, your GBA save data will saved here so make sure you back it up if you ever upgrade Bizhawk)
+Download and extract [Bizhawk (emulator) **2.9** ](https://github.com/TASEmulators/BizHawk/releases/tag/2.9) (extract this somewhere you will remember, your GBA save data will saved here so make sure you back it up if you ever upgrade Bizhawk).
 
-Load up and start a supported game (bring you own ROM, please do not ask anyone in Discord for them)
+Load up and start a supported game (bring you own ROM, please do not ask anyone in Discord for them).
 
 #### Recommended Bizhawk settings
-Config > Hotkeys > Tools > Change the keybind for "Lua Console" (I just use the `L` key for Lua)
+Config > Hotkeys > Tools > Change the keybind for "Lua Console" (I just use the `L` key for Lua).
 
-Config > Customize... > Untick `Pause when menu activated`, also tick `Run in background`
+Config > Customize... > Untick `Pause when menu activated`, also tick `Run in background`.
 
-Tools > Lua Console > File > Recent Scripts > Tick `Autoload Script` (this saves a lot of clicking if you're constantly restarting the Lua script in Bizhawk)
+Tools > Lua Console > File > Recent Scripts > Tick `Autoload Script` (this saves a lot of clicking if you're constantly restarting the Lua script in Bizhawk).
 
-If you want to gamepad inputs displayed on-screen you can go to View > tick `Display Input`
+If you want to gamepad inputs displayed on-screen you can go to View > tick `Display Input`.
 
 ### Step 2: Download The Bot
-Download the latest copy of the bot [here](https://github.com/40Cakes/pokebot-bizhawk/archive/refs/heads/main.zip) (optionally `git clone` this repo if you know how to use git)
+Download the latest copy of the bot [here](https://github.com/40Cakes/pokebot-bizhawk/archive/refs/heads/main.zip) (optionally `git clone` this repo if you know how to use git.
 
-Make a new folder called `pokebot-bizhawk`
+Make a new folder called `pokebot-bizhawk`.
 
-Extract `main.zip` into `pokebot-bizhawk`
+Extract `main.zip` into `pokebot-bizhawk`.
 
 In  the `pokebot-bizhawk` folder you just extracted and install the required Python modules using one of the following options:
 
 âš  Warning: take caution and inspect `.bat` files you've downloaded from the Internet before running!
-- Option 1: Run `requirements.bat` to automatically install the required Python modules
-- Option 2: Open a terminal in the `pokebot-bizhawk` folder and run `python.exe -m pip install -r .\requirements.txt`
+- Option 1: Run `requirements.bat` to automatically install the required Python modules.
+- Option 2: Open a terminal in the `pokebot-bizhawk` folder and run `python.exe -m pip install -r .\requirements.txt`.
 
 ### Step 3: Modifying Config
-Visit [Wiki:Config File](https://github.com/40Cakes/pokebot-bizhawk/wiki/Config-File) to learn how to configure the bot to run in the desired mode (default bot mode: Starter Pokemon soft resets)
+Visit [Wiki:Config File](https://github.com/40Cakes/pokebot-bizhawk/wiki/Config-File) to learn how to configure the bot to run in the desired mode (default bot mode: Starter Pokemon soft resets).
 
 ### Step 4: Running The Bot
-Set your trainer in the correct location for the `bot_mode` you have set in `config.yml` in step 3
+Set your trainer in the correct location for the `bot_mode` you have set in `config.yml` in step 3.
 
-Open the Bizhawk Lua Console (Tools > Lua Console), then go to Script > Open Script and open `bizhawk.lua` from the `pokebot-bizhawk` folder (note: you will lose control of your trainer while `bizhawk.lua` is running, you can pause the Lua script at any time)
+Open the Bizhawk Lua Console (Tools > Lua Console), then go to Script > Open Script and open `bizhawk.lua` from the `pokebot-bizhawk` folder (note: you will lose control of your trainer while `bizhawk.lua` is running, you can pause the Lua script at any time).
 
-Start the bot by running `run.bat` file! (or `python.exe .\bot.py` in a terminal)
+Start the bot by running `run.bat` file (or `python.exe .\bot.py` in a terminal)!
