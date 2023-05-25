@@ -17,6 +17,8 @@ Download and install [Bizhawk prereqs](https://github.com/TASEmulators/BizHawk-P
 
 Download and extract [Bizhawk (emulator) **2.9** ](https://github.com/TASEmulators/BizHawk/releases/tag/2.9) (extract this somewhere you will remember, your save data will saved in `GBA/SaveRAM` so make sure you back it up if you ever upgrade Bizhawk).
 
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/github/wiki/images/bizhawkDownload.png)
+
 Run `EmuHawk.exe` to launch Bizhawk.
 
 Load up and start a supported game (bring you own ROM, please do not ask anyone in Discord for them).
