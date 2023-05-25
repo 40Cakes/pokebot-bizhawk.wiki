@@ -8,16 +8,16 @@ First up, you will need to install a few things:
 ### Python
 Download and install the [latest version of Python](https://www.python.org/downloads/) (important: during the install, tick `Add python.exe to PATH`).
 
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/github/wiki/images/pythonPATH.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/pythonPATH.png)
 
 ### Bizhawk (Emulator)
 Download and install [Bizhawk prereqs](https://github.com/TASEmulators/BizHawk-Prereqs/releases), under Assets > `bizhawk_prereqs_vx.x.x.zip ` (this includes .NET and other frameworks for Bizhawk to run).
 
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/github/wiki/images/bizhawkPrereqs.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/bizhawkPrereqs.png)
 
 Download and extract [Bizhawk (emulator) **2.9** ](https://github.com/TASEmulators/BizHawk/releases/tag/2.9) (extract this somewhere you will remember, your save data will saved in `GBA/SaveRAM` so make sure you back it up if you ever upgrade Bizhawk).
 
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/github/wiki/images/bizhawkDownload.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/bizhawkDownload.png)
 
 Run `EmuHawk.exe` to launch Bizhawk.
 
@@ -35,7 +35,7 @@ To display gamepad inputs on-screen go to View > tick `Display Input`.
 ### Step 2: Download The Bot
 Download the latest copy of the bot [here](https://github.com/40Cakes/pokebot-bizhawk/archive/refs/heads/main.zip) (optionally `git clone` this repo if you know how to use git.
 
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/github/wiki/images/botDownload.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/botDownload.png)
 
 Make a new folder called `pokebot-bizhawk`.
 
@@ -55,6 +55,6 @@ Set your trainer in the correct location for the `bot_mode` you have set in `con
 
 Open the Bizhawk Lua Console (Tools > Lua Console), then go to Script > Open Script and open `bizhawk.lua` from the `pokebot-bizhawk` folder (note: you will lose control of your trainer while `bizhawk.lua` is running, you can pause the Lua script at any time).
 
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/github/wiki/images/bizhawkLuaConsole.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/bizhawkLuaConsole.png)
 
 Finally, start the Python script (the bot) by running `run.bat` file (or `python.exe .\bot.py` in a terminal)!
