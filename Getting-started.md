@@ -6,7 +6,9 @@ Please follow this guide carefully before asking for help in the `#bot-support‚ù
 First up, you will need to install a few things:
 
 ### Python
-Download and install the [latest version of Python](https://www.python.org/downloads/) (important: during the install, tick `Add Python to PATH`).
+Download and install the [latest version of Python](https://www.python.org/downloads/) (important: during the install, tick `Add python.exe to PATH`).
+
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/github/wiki/images/pythonPATH.png)
 
 ### Bizhawk (Emulator)
 Download and install [Bizhawk prereqs](https://github.com/TASEmulators/BizHawk-Prereqs/releases) (this includes .NET and other frameworks for Bizhawk to run).
