@@ -4,7 +4,7 @@ This page will walk you through how to set up your own instance of a `pokebot-bi
 
 Please follow this guide carefully before asking for help in the `#bot-support❓` channel. If you do need help, please provide a clear and concise description of your issues, along with any screenshots and error logs.
 
-## Requirements
+## Step 1: Installing Requirements
 First up, you will need to install a few things:
 
 ### Python
@@ -15,13 +15,27 @@ Download and install [Bizhawk prereqs](https://github.com/TASEmulators/BizHawk-P
 
 Download and extract [Bizhawk (emulator) **2.9** ](https://github.com/TASEmulators/BizHawk/releases/tag/2.9) (extract this somewhere you will remember, your GBA save data will saved here so make sure you back it up if you ever upgrade Bizhawk)
 
-Load up and start a supported game (bring you own ROM)
+Load up and start a supported game (bring you own ROM, please do not ask anyone in Discord for them)
 
-### The Bot
-Download the bot [here](https://github.com/40Cakes/pokebot-bizhawk/archive/refs/heads/main.zip) (optionally `git clone` this repo) and extract it into a folder (preferably named `pokebot-bizhawk`)
+#### Recommended Bizhawk settings
+Config > Hotkeys > Tools > Change the keybind for "Lua Console" (I just use the `L` key for Lua)
 
-Open the `pokebot-bizhawk` folder you just extracted and install the required Python modules
+Config > Customize... > Untick `Pause when menu activated`, also tick `Run in background`
+
+Tools > Lua Console > File > Recent Scripts > Tick `Autoload Script` (this saves a lot of clicking if you're constantly restarting the Lua script in Bizhawk)
+
+If you want to gamepad inputs displayed on-screen you can go to View > tick `Display Input`
+
+### Step 2: Download The Bot
+Download the latest copy of the bot [here](https://github.com/40Cakes/pokebot-bizhawk/archive/refs/heads/main.zip) (optionally `git clone` this repo if you know how to use git)
+
+Make a new folder called `pokebot-bizhawk`
+
+Extract `main.zip` into `pokebot-bizhawk`
+
+In  the `pokebot-bizhawk` folder you just extracted and install the required Python modules using one of the following options:
 
 ⚠ Warning: take caution and inspect `.bat` files you've downloaded from the Internet before running!
 - Option 1: Run `requirements.bat` to automatically install the required Python modules
 - Option 2: Open a terminal in the `pokebot-bizhawk` folder and run `python.exe -m pip install -r .\requirements.txt`
+
