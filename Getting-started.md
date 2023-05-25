@@ -48,7 +48,7 @@ In  the `pokebot-bizhawk` folder you just extracted and install the required Pyt
 - Option 2: Open a terminal in the `pokebot-bizhawk` folder and run `python.exe -m pip install -r .\requirements.txt`.
 
 ### Step 3: Modifying Config
-Visit [Wiki:Config File](https://github.com/40Cakes/pokebot-bizhawk/wiki/Config-File) to learn how to configure the bot to run in the desired mode (default bot mode: Starter Pokemon soft resets).
+Visit [Wiki:Config file](https://github.com/40Cakes/pokebot-bizhawk/wiki/Config-file) to learn how to configure the bot to run in the desired mode (default bot mode: Starter Pokemon soft resets).
 
 ### Step 4: Running The Bot
 Set your trainer in the correct location for the `bot_mode` you have set in `config.yml` in step 3.
