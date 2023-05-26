@@ -33,7 +33,7 @@ Tools > Lua Console > File > Recent Scripts > Tick `Autoload Script` (this saves
 To display gamepad inputs on-screen go to View > tick `Display Input`.
 
 ### Step 2: Download The Bot
-Download the latest copy of the bot [here](https://github.com/40Cakes/pokebot-bizhawk/archive/refs/heads/main.zip) (optionally `git clone` this repo if you know how to use git.
+Download the latest copy of the bot [here](https://github.com/40Cakes/pokebot-bizhawk/archive/refs/heads/main.zip) (optionally `git clone` this repo if you know how to use git).
 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/botDownload.png)
 
