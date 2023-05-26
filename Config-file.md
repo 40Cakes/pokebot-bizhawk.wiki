@@ -12,7 +12,7 @@ TODO:
 Start the bot while on the acro bike - player will bunny hop on the spot (useful for saving steps in Safari Zone).
 
 #### `Run/Surf between coords`
-Run between 2 different x,y coords (set coord1 and coord2 fields in config.yml) (you can use `view_coords.lua` Bizhawk script in `pokebot-bizhawk` to display your current coords on-screen).
+Run between 2 different x,y coords (set `coord1` and `coord2` fields) (you can use `view_coords.lua` Bizhawk script in `pokebot-bizhawk` to display your current coords on-screen).
 
 #### `Run/Surf until obstructed` 
 The bot will run back and forth in the directions specified in `obstructed_dir`, until it bonks into a wall (note `Up`, `Down`, `Left`, `Right` are case sensitive).
