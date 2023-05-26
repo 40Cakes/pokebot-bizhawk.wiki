@@ -39,7 +39,7 @@ Download the latest copy of the bot [here](https://github.com/40Cakes/pokebot-bi
 
 Make a new folder called `pokebot-bizhawk`.
 
-Extract `main.zip` into `pokebot-bizhawk`.
+Extract `pokebot-bizhawk-main.zip` into `pokebot-bizhawk`.
 
 In  the `pokebot-bizhawk` folder you just extracted and install the required Python modules using one of the following options:
 
