@@ -132,7 +132,10 @@ Answers to questions frequently asked in the live chat of the stream, please che
    - 1 in 1,073,741,824
 
 -  ### What about a shiny with 6 perfect IVs?
-   - 1 in 4,398,046,511,104
+   - 1 in 8,796,093,000,000
+
+-  ### What about a shiny seedot with 6 perfect IVs?
+   - Wild Seedot actually can't be generated with perfect IVs, but if they could it'd be 1 in 879,609,300,000,000.
 
 ## Seedot F.A.Qs
 Because it's gotten to this point.
