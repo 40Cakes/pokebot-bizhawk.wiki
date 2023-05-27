@@ -158,7 +158,7 @@ Because it's gotten to this point.
    - Probably not, Seedot is expected to be the single worst part of the whole challenge. 
    - Seedot has a 1% encounter rate, and is the only Pokémon with an encounter rate this low we will need to get before we have access to breeding and can guarantee all 'encounters' will be Seedot. As we don't have bikes, running is the fastest we can move, and the repel trick will not work on Seedot.
 
--  ### What about other 1%s like Volbeat or Keckleon?
+-  ### What about other 1% encounters like Volbeat or Keckleon?
    - We will have access to breeding and bikes by then.
 
 -  ### What about Feebas?
