@@ -53,7 +53,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 
   - ### How long has the bot been playing?
     - A timer can be found at the top of the bottom right panel on the overlay. 
-    - The bot started on the 31st December 2022 [UTC]
+    - The bot started on the 1st January 2023 AEST. (or the 31st December 2022 in UTC.)
 
 ## What does the bot do?
 
@@ -147,7 +147,7 @@ Because it's gotten to this point.
    - Even if we weren't forced to hunt on this route because of the rules of the challenge, no. Seedot is a 1% encounter in every single route in the game where it shows up. The same goes for Nuzleaf.
 
 -  ### How long has Seedot taken?
-   - Seedot has been hunted non-stop since **20th Feb 2023**. 
+   - Seedot has been hunted non-stop since **20th Feb 2023 UTC**. 
    - Seedot hunt encounters are roughly `[whatever the total encounters is] - 243,406`.
 
 -  ### Why are you hunting just the Seedot and not all the other Pokémon on other routes?
@@ -157,6 +157,12 @@ Because it's gotten to this point.
 -  ### Will everything take this long?
    - Probably not, Seedot is expected to be the single worst part of the whole challenge. 
    - Seedot has a 1% encounter rate, and is the only Pokémon with an encounter rate this low we will need to get before we have access to breeding and can guarantee all 'encounters' will be Seedot. As we don't have bikes, running is the fastest we can move, and the repel trick will not work on Seedot.
+
+-  ### What about other 1%s like Volbeat or Keckleon?
+   - We will have access to breeding and bikes by then.
+
+-  ### What about Feebas?
+   - Feebas is a 50% encounter once you find the tile. 
 
 -  ### How long is Seedot going to take?
    - ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
