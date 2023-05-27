@@ -53,7 +53,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 
   - ### How long has the bot been playing?
     - A timer can be found at the top of the bottom right panel on the overlay. 
-    - The bot started on the 1st January 2023 AEST. (or the 31st December 2022 in UTC.)
+    - The bot started on the **1st January 2023 AEST**. (**31st December 2022 UTC**.)
 
 ## What does the bot do?
 
