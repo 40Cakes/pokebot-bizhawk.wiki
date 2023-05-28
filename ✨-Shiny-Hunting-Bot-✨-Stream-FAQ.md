@@ -122,7 +122,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
    - **Yes**. The tickets and event flags will be edited into the save, and will be done at the end of the challenge.
 
 -  ### Will the bot catch Pokémon with perfect/no IVs? / Has the bot seen a Pokémon with perfect/no IVs?
-   - **No**. The bot only cares about shininess. We haven't seen any and the odds of seeing a Pokémon with 6 perfect/0 IVs are so low it's incredibly unlikely it'll ever happen (yes even if the challenge takes years, you're underestimating the scale of a billion) but if it did it would be logged to the Discord. 
+   - **Yes**, the bot will catch any Pokémon with 6 identical IVs. No we haven't seen any so far.
 
 ## What's up with that?
 
