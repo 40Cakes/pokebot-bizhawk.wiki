@@ -62,7 +62,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
      - Once the Pokémon has been caught, the bot saves the game.
 
   - ### Does the bot catch extra shiny Pokémon it encounters?
-     - Yes, the bot catches every shiny, not just the ones it needs.
+     - **Yes**, the bot catches every shiny, not just the ones it needs.
 
   - ### What if the bot runs out of box space? / What will you do with the extra shinies?
     - Extra Pokémon in boxes will be transferred to another save file via save editing once the boxes start to get full. 
@@ -82,43 +82,56 @@ Answers to questions frequently asked in the live chat of the stream, please che
    - ### How does the bot hunt for static encounters, like Rayquaza?
      - The bot uses the run away method that shiny hunters use. Examples of the bot doing this can be found in the `#running-examples` channel of [the Discord](https://discord.com/invite/CXQDjGSeyV).
 
+   - ### How does the bot hunt for Feebas? Will it pull the tiles from memory?
+     - The bot will search for Feebas tiles, as if it were a person using no external tools to check tiles.
+
    - ### When does the bot save?
      - The bot saves after it catches a shiny - saving more often isn't necessary since in the event of a crash nothing would be lost.
 
 ## "Will the bot...?"
 
 - ### Will the bot use trades? / Will the bot do trade evolutions?
-  - No. The bot will be using a single Emerald version only.
+  - **No**. The bot will be using a single Emerald version only.
+  - This means all trade evolutions and version exclusives not present in Emerald are not a part of the challenge.
 
 - ### Will the bot use RNG Manipulation?
-  - No. 
+  - **No**. 
 
 -  ### Will the bot use the repel trick?
-   - Yes, where possible.
+   - **Yes**, where possible.
 
 -  ### Will the bot use breeding to hunt Pokémon with low encounter rates?
-   - Yes.
+   - **Yes**. A poll will be made for each Pokémon so viewers can decide which Pokémon they would like to see hunted through breeding, and which should be hunted through Random Encounter.
 
--  ### Will the bot check if the eggs are shiny before they hatch?
-   - No. The bot can check this but on stream the bot will hatch all eggs.
+-  ### Can you tell if an egg is shiny before it hatches? / Will the bot only hatch shiny eggs?
+   - **Yes** and **No**: 
+   - **Yes**, the Pokémon is generated upon recieving the egg, so programs such as the bot can be used to check if they are shiny before they hatch.
+   - **No**, the bot will not check if the eggs are shiny and hatch only those. All eggs will be hatched and the SV will be hidden from viewers.
+
+-  ### Will the bot breed Mudkip pre-evolutions?
+   - **Yes**. However, 40 Cakes forgot we needed a female shiny Mudkip to breed Mudkip without Ditto, and this was realised so far in that it was decided we wouldn't reset. Because of this, **Mudkip and Marshtomp will be accuired post-game**, when Ditto is available.
 
 -  ### Will the bot use emulator speedup/throttling?
-   - No. ​Some people in the Discord run the bot unthrottled, but we obey the laws of time and physics in this stream.
+   - **No**. ​Some people in the Discord run the bot unthrottled, but we obey the laws of time and physics in this stream.
 
 -  ### Will the bot battle trainers and gyms by itself?
-   - No, these will be done manually.
+   - **No**, these will be done manually.
 
 -  ### Will the bot hunt event Pokémon like Latias/Latios/Mew/Etc?
-   - Yes. The tickets and event flags will be edited into the save, and will be done at the end of the challenge.
+   - **Yes**. The tickets and event flags will be edited into the save, and will be done at the end of the challenge.
 
 ## What's up with that?
 
 -  ### Why is there a non-shiny Breloom named B?
    - When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour.
    - The same goes for names, the longer the name the longer each encounter becomes. For these reasons, a non-shiny Breloom with a single-character name is used.
+   - 🅱️ is for 🅱️ased.
 
 -  ### Why is the bot running around the outside of the grass like that?
    - Because it looks cool.
+
+-  ### Why did you move grass patches? Did the hunt change?
+   - So long as the route is the same, the hunt has not changed. Sometimes the bot gets moved to another part of the route during long grinds for a change of scenery.
 
 -  ### What's with those Pokémon in the background? Can they be shiny?
    - They're just there for decoration, and yes they can be shiny - they even have a boosted rate!
@@ -126,16 +139,16 @@ Answers to questions frequently asked in the live chat of the stream, please che
 ## Pokémon F.A.Qs
 
 -  ### What is the chance of a shiny Pokémon in Emerald?
-   - 1 in 8,192
+   - **1 in 8,192**
 
 -  ### What is the chance of a Pokémon having 6 perfect IVs?
-   - 1 in 1,073,741,824
+   - **1 in 1,073,741,824**
 
 -  ### What about a shiny with 6 perfect IVs?
-   - 1 in 8,796,093,000,000
+   - **1 in 8,796,093,000,000**
 
 -  ### What about a shiny seedot with 6 perfect IVs?
-   - Wild Seedot actually can't be generated with perfect IVs, but if they could it'd be 1 in 879,609,300,000,000.
+   - Wild Seedot actually can't be generated with perfect IVs, but if they could it'd be **1 in 879,609,300,000,000.**
 
 ## Seedot F.A.Qs
 Because it's gotten to this point.
@@ -143,12 +156,17 @@ Because it's gotten to this point.
 -  ### What are the odds for shiny Seedot?
    - Seedot is a **1% encounter**. This makes the odds of a shiny Seedot **1 in 819,200**.
 
--  ### Can't you go somewhere else where it's more common?
-   - Even if we weren't forced to hunt on this route because of the rules of the challenge, no. Seedot is a 1% encounter in every single route in the game where it shows up. The same goes for Nuzleaf.
+-     ### Can't you go somewhere else where it's more common?
+      - Even if we weren't forced to hunt on this route because of the rules of the challenge, no. Seedot is a **1% encounter** in every single route in the game where it shows up. The same goes for Nuzleaf.
+
+      ### 🤓 What about the in-game trade Seedot?
+      - DOTS is the same Pokémon every time and cannot be shiny.
+      - **Longer version for nerds: **DOTS is a Pokémon already generated by the game before he's given to you. Information about him, including his PID, OT (Original Trainer) and the TID and SID of said trainer are already set by the game beforehand. This means the trade will always give you the exact same Pokémon, who is not shiny.
+         - **Data for turbo-nerds:** DOTS is a male level 4 Seedot with the PID 00000084 and a Relaxed nature. His OT is named KOBE and has a TID of 38726 and an SID of 00000 (or incomplete trainer data, which is common for NPCs in R/S/E)
 
 -  ### How long has Seedot taken?
-   - Seedot has been hunted non-stop since **20th Feb 2023 UTC**. 
-   - Seedot hunt encounters are roughly `[whatever the total encounters is] - 243,406`.
+   - Seedot has been hunted non-stop since **19th Feb AEST** (**20th Feb 2023 UTC**)
+   - Seedot hunt encounters are roughly `[whatever the total encounters is] - 290,993`.
 
 -  ### Why are you hunting just the Seedot and not all the other Pokémon on other routes?
    - After Seedot took a long while, the bot was moved over to other routes to do just that. People complained because they wanted Seedot, so now you're stuck hunting for Seedot until we get one. After we get one Seedot, we'll get the rest of the Pokémon we need before the badge and then get the last Seedot.
@@ -156,13 +174,15 @@ Because it's gotten to this point.
 
 -  ### Will everything take this long?
    - Probably not, Seedot is expected to be the single worst part of the whole challenge. 
-   - Seedot has a 1% encounter rate, and is the only Pokémon with an encounter rate this low we will need to get before we have access to breeding and can guarantee all 'encounters' will be Seedot. As we don't have bikes, running is the fastest we can move, and the repel trick will not work on Seedot.
+   - Seedot has a **1% encounter rate**, and is the only Pokémon with an encounter rate this low we will need to get before we have access to breeding and can guarantee all 'encounters' will be Seedot. As we don't have bikes, running is the fastest we can move, and the repel trick will not work on Seedot.
 
--  ### What about other 1% encounters like Volbeat or Keckleon?
-   - We will have access to breeding and bikes by then.
+   -  ### 🤓 What about other 1% encounters?
+      - We will have access to breeding and bikes by then. Some of these may also work with the repel trick.
 
--  ### What about Feebas?
-   - Feebas is a 50% encounter once you find the tile. 
+   -  ### 🤓 What about Feebas?
+      - Feebas is a **50% encounter** once you find the tile. 
+      - Tiles change daily¹ or when the Trendy Phrase is changed, so once the bot finds a tile it'll have a lot of time to stick with it.
+         - _¹ There is conflicting information online surrounding this. It may be daily, every week, randomly or never._
 
 -  ### How long is Seedot going to take?
    - ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
