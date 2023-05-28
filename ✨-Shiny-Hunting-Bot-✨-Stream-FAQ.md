@@ -20,6 +20,7 @@ This bot is attempting a **Professor Oak's Living Shiny Dex Challenge** in Poké
 - `!download` - Links to the Github repo.
 - `!discord` - Links to [the Discord](https://discord.gg/CXQDjGSeyV)
 - `!twitter` - Links to [40 Cakes' Twitter](https://twitter.com/40_Cakes), which acts as a shiny log.
+- `!feebas` - Explains how the bot will hunt Feebas, since we get that so often.
 
 # What does X mean?
 
@@ -120,8 +121,8 @@ Answers to questions frequently asked in the live chat of the stream, please che
 -  ### Will the bot hunt event Pokémon like Latias/Latios/Mew/Etc?
    - **Yes**. The tickets and event flags will be edited into the save, and will be done at the end of the challenge.
 
--  ### Will the bot catch Pokémon with perfect IVs? / Has the bot seen a Pokémon with perfect IVs?
-   - **No**. The bot only cares about shininess. We haven't seen any and the odds of seeing a Pokémon with 6 perfect IVs are so low it's incredibly unlikely it'll ever happen (yes even if the challenge takes years, you're underestimating the scale of a billion) but if it did it would be logged to the Discord. 
+-  ### Will the bot catch Pokémon with perfect/no IVs? / Has the bot seen a Pokémon with perfect/no IVs?
+   - **No**. The bot only cares about shininess. We haven't seen any and the odds of seeing a Pokémon with 6 perfect/0 IVs are so low it's incredibly unlikely it'll ever happen (yes even if the challenge takes years, you're underestimating the scale of a billion) but if it did it would be logged to the Discord. 
 
 ## What's up with that?
 
@@ -184,8 +185,8 @@ Because it's gotten to this point.
 
    -  ### 🤓 What about Feebas?
       - Feebas is a **50% encounter** once you find the tile. 
-      - Tiles change daily¹ or when the Trendy Phrase is changed, so once the bot finds a tile it'll have a lot of time to stick with it.
-         - _¹ There is conflicting information online surrounding this. It may be daily, every week, randomly or never._
+      - Tiles change when the Trendy Phrase is changed¹, so once the bot finds a tile it'll have time to stick with it.
+         - _¹ There is conflicting information online surrounding Feebas tiles changing without manually changing the Trendy Phrase. No matter when this is, it'll be fine._
 
 -  ### How long is Seedot going to take?
    - ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
