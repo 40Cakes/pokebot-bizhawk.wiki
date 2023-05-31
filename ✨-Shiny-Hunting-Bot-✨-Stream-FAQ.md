@@ -139,6 +139,9 @@ Answers to questions frequently asked in the live chat of the stream, please che
 -  ### What's with those Pokémon in the background? Can they be shiny?
    - They're just there for decoration, and yes they can be shiny - they even have a boosted rate!
 
+-  ### What does it mean when an SV is highlighted purple?
+   - This is just a fun little overlay easter egg to show which Pokémon are "anti-shiny", the complete opposite of a shiny. Basically anything with an SV of 65,528 - 65,535 is anti-shiny.
+
 ## Pokémon F.A.Qs
 
 -  ### What is the chance of a shiny Pokémon in Emerald?
