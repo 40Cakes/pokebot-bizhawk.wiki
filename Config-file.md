@@ -1,31 +1,37 @@
 In the `pokebot-bizhawk` folder, you will find a `config.yml` file, open and edit this file to change the behaviour of the bot.
 
 ## Bot Mode
-![](https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/move.png)
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/move.png" width="400" />
+
 `Move between coords` - Run between 2 different x,y coords. Set `pos1` and `pos2` in the `coords` field below `bot_mode` to specify the two positions it should run between.
 (You can use `view_coords.lua` Bizhawk script in `pokebot-bizhawk` to display your current coords on-screen).
 
 `Move until obstructed` - The bot will run back and forth either Up/Down or Left/Right specified by either `Horizontal` or `Vertical` in the `direction` option.
 
-![](https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/acro.png)
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/acro.png" width="400" />
+
 `Bunny Hop` - Start the bot while on the acro bike - player will bunny hop on the spot (useful for saving steps in Safari Zone).
 
-![](https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/fishing.png)
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/fishing.png" width="400" />
+
 `Fishing` - Must have a fishing rod registered, start the bot with the trainer facing water.
 
-![](https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/starters.png)
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/starters.png" width="400" />
+
 `Starters` - Starter soft resets, choose a `starter_pokemon` in the config below, place the trainer facing the bag on the ground and SAVE before starting the bot.
 For starters, the script will stop once a shiny is encountered.
 
 _NOTE: Emerald's RNG seed, used for generating random Pokemon, is always the same. The bot will attempt to avoid hitting duplicate frames to lessen the odds of getting identical starters each reset. The increasing delay between picking starters is a result of this choice. You should restart your save file or save edit your trainer ID occasionally to reset the delay and get a new set of possible frames._
  
-![](https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/rayquaza.png)
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/rayquaza.png" width="400" />
+
 `Rayquaza` - Start the bot with the trainer facing Rayquaza, it will run in and out of the room and kill the script once a shiny is spotted.
 
-![](https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/groudon.png)
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/groudon.png" width="400" />
+
 `Groudon` - Start the bot with the trainer on the platform in front of Groudon, it will run in and out of the room and kill the script once a shiny is spotted.
 
-![](https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/kyogre.png)
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/move.png" width="400" />
 `Kyogre` - Start the bot with the trainer on the platform in front of Kyogre, it will run in and out of the room and kill the script once a shiny is spotted.
 
 ![](https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/latis.png)
