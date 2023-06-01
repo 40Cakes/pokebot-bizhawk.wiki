@@ -158,6 +158,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 
 -  ### What about a shiny seedot with 6 perfect IVs?
    - Wild Seedot actually can't be generated with perfect IVs, but if they could it'd be **1 in 879,609,300,000,000.**
+   - Note: shininess is not only based on a Pokemon PID, but also the trainer ID and secret ID - need to confirm if the above statement is true for all combinations of PIDs, TIDs and SIDs.
 
 ## Seedot F.A.Qs
 Because it's gotten to this point.
@@ -174,8 +175,8 @@ Because it's gotten to this point.
       - **Data for turbo-nerds:** DOTS is a male level 4 Seedot with the PID 00000084 and a Relaxed nature. His OT is named KOBE and has a TID of 38726 and an SID of 00000 (or incomplete trainer data, which is common for NPCs in R/S/E.)
 
 -  ### How long has Seedot taken?
-   - Seedot has been hunted non-stop since **19th Feb AEST** (**20th Feb 2023 UTC**)
-   - Seedot hunt encounters are roughly `[whatever the total encounters is] - 290,993`.
+   - Seedot has been hunted basically non-stop since **19th Feb AEST** (**20th Feb 2023 UTC**)
+   - You can roughly calculate the total number of Route 102 encounters by multiplying the current `Seedot encounters` by `100`.
 
 -  ### Why are you hunting just the Seedot and not all the other Pokémon on other routes?
    - After Seedot took a long while, the bot was moved over to other routes to do just that. People complained because they wanted Seedot, so now you're stuck hunting for Seedot until we get one. After we get one Seedot, we'll get the rest of the Pokémon we need before the badge and then get the last Seedot.
