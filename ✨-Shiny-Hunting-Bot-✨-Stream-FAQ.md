@@ -176,6 +176,7 @@ Because it's gotten to this point.
 
 -  ### How long has Seedot taken?
    - Seedot has been hunted basically non-stop since **19th Feb AEST** (**20th Feb 2023 UTC**)
+   - Seedot was encountered before this, but this is when we committed to it.
    - You can roughly calculate the total number of Route 102 encounters by multiplying the current `Seedot encounters` by `100`.
 
 -  ### Why are you hunting just the Seedot and not all the other Pokémon on other routes?
