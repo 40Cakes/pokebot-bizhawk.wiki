@@ -53,7 +53,7 @@ Visit [Wiki:Config file](https://github.com/40Cakes/pokebot-bizhawk/wiki/Config-
 ### Step 4: Running The Bot
 Set your trainer in the correct location for the `bot_mode` you have set in `config.yml` in step 3.
 
-Open the Bizhawk Lua Console (Tools > Lua Console), then go to Script > Open Script and open `bizhawk.lua` from the `pokebot-bizhawk` folder (note: you will lose control of your trainer while `bizhawk.lua` is running, you can pause the Lua script at any time).
+Open the Bizhawk Lua Console (Tools > Lua Console), then go to Script > Open Script and open `pokebot.lua` from the `pokebot-bizhawk` folder (note: you will lose control of your trainer while `pokebot.lua` is running, you can pause the Lua script at any time).
 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/bizhawkLuaConsole.png)
 
