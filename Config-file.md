@@ -4,10 +4,12 @@ In the `pokebot-bizhawk` folder, you will find a `config.yml` file, open and edi
 
 Set `bot_mode` to any of the following strings, make sure to read exactly where you need to place your trainer for each mode.
 
-***
+_NOTE: Emerald's RNG seed for generating random Pokemon is always the same. For encounters that use soft resets, the bot will attempt to avoid hitting duplicate frames to lessen the odds of getting identical Pokemon. This choice causes reset encounters on the same save file to take progressively longer, so it's recommended that for the `Starters` bot mode, you should occasionally start a new save file to reset this delay._
 
-### `Move between coords` and `Move until obstructed`
-
+### Random Encounters
+<details>
+<summary>'Move between coords' and 'Move until obstructed'</summary>
+<br>
 <img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/move.png" width="400" />
 
 `Move between coords` - Run between 2 different x,y coords. Set `pos1` and `pos2` in the `coords` field below `bot_mode` to specify the two positions it should run between.
@@ -15,68 +17,18 @@ Set `bot_mode` to any of the following strings, make sure to read exactly where 
 
 `Move until obstructed` - The bot will run back and forth either Up/Down or Left/Right specified by either `Horizontal` or `Vertical` in the `direction` option.
 
-***
+</details>
 
-### `Bunny Hop`
-
+<details>
+<summary>Bunny hop</summary>
 <img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/acro.png" width="400" />
 
 `Bunny Hop` - Start the bot while on the acro bike - player will bunny hop on the spot (useful for saving steps in Safari Zone).
 
-***
+</details>
 
-### `Starters`
-
-<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/starters.png" width="400" />
-
-`Starters` - Starter soft resets, choose a `starter_pokemon` in the config below, place the trainer facing the bag on the ground and SAVE before starting the bot.
-For starters, the script will stop once a shiny is encountered.
-
-_NOTE: Emerald's RNG seed, used for generating random Pokemon, is always the same. The bot will attempt to avoid hitting duplicate frames to lessen the odds of getting identical starters each reset. The increasing delay between picking starters is a result of this choice. You should restart your save file or save edit your trainer ID occasionally to reset the delay and get a new set of possible frames._
-
-***
-
-### `Rayquaza`
-
-<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/rayquaza.png" width="400" />
-
-`Rayquaza` - Start the bot with the trainer facing Rayquaza, it will run in and out of the room and kill the script once a shiny is spotted.
-
-***
-
-### `Groudon`
-
-<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/groudon.png" width="400" />
-
-`Groudon` - Start the bot with the trainer on the platform in front of Groudon, it will run in and out of the room and kill the script once a shiny is spotted.
-
-***
-
-### `Kyogre`
-
-<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/kyogre.png" width="400" />
-
-`Kyogre` - Start the bot with the trainer on the platform in front of Kyogre, it will run in and out of the room and kill the script once a shiny is spotted.
-
-***
-
-### `Southern Island`
-
-<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/latis.png" width="400" />
-
-`Southern Island` - Start the bot with the trainer facing the sphere on Southern Island.
-
-***
-
-### `Mew`
-
-<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/mew.png" width="400" />
-
-`Mew` - Start the bot on Faraway Island, in front of the entrance to the grassy area with Mew.
-
-***
-
-### `Sweet Scent`
+<details>
+<summary>Sweet Scent</summary>
 
 <img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/sweet_scent.png" width="400" />
 
@@ -84,15 +36,128 @@ _NOTE: Emerald's RNG seed, used for generating random Pokemon, is always the sam
 
 _NOTE: This mode has been untested for some time. It may currently be broken._
 
+</details>
 
-### `Fishing`
+<details>
+<summary>Fishing</summary>
 
 <img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/fishing.png" width="400" />
 
 `Fishing` - Must have a fishing rod registered, start the bot with the trainer facing water.
 
+_NOTE: This mode has been untested for some time. It may currently be broken._
+
+</details>
+
+### Gift Pokemon
+<details>
+<summary>Starters</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/starters.png" width="400" />
+
+`Starters` - Choose a `starter` in the config file, and place the trainer facing Birch's bag and SAVE before starting the bot. The script will pick a starter and soft reset until a shiny is received.
+
+</details>
+
+<details>
+<summary>Johto Starters</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/johto.png" width="400" />
+
+`Johto Starters` - Choose a `johto_starter` in the config file, then place the trainer facing the desired Pokeball in Birch's lab and SAVE before starting the bot. The script will soft reset until a shiny starter is received.
+
+</details>
+
+<details>
+<summary>Castform</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/castform.png" width="400" />
+
+`Castform` - Castform soft resets. Place the trainer facing the scientist in the Weather Institute and SAVE before starting the bot. The script will stop once a shiny Castform is received.
+
+</details>
+
+<details>
+<summary>Fossil</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/fossil.png" width="400" />
+
+`Fossil` - Choose a `fossil` in the config file, then place the trainer facing the Fossil Scientist in Devon after handing over the fossil and re-entering the room. Make sure to SAVE before starting the bot. The script will stop once a shiny fossil is received.
+
+</details>
+
+### Static Pokemon
+<details>
+<summary>Groudon, Kyogre and Rayquaza</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/groudon.png" width="400" />
+
+`Groudon` - Start the bot with the trainer on the platform in front of Groudon, it will run in and out of the room and kill the script once a shiny is spotted.
+
 ***
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/kyogre.png" width="400" />
+
+`Kyogre` - Start the bot with the trainer on the platform in front of Kyogre, it will run in and out of the room and kill the script once a shiny is spotted.
+
 ***
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/rayquaza.png" width="400" />
+
+`Rayquaza` - Start the bot with the trainer facing Rayquaza, it will run in and out of the room and kill the script once a shiny is spotted.
+
+</details>
+
+<details>
+<summary>Southern Island</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/latis.png" width="400" />
+
+`Southern Island` - Start the bot with the trainer facing the sphere on Southern Island.
+
+</details>
+
+<details>
+<summary>Regi Trio</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/regi.png" width="400" />
+
+`Regi Trio` - Start the bot facing the target Regi in Ancient Tomb, Island Cave or Desert Ruins after saving. The bot will continually battle, flee, and re-enter the room until a shiny is encountered.
+
+</details>
+
+<details>
+<summary>Mew</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/mew.png" width="400" />
+
+`Mew` - Start the bot on Faraway Island, in front of the entrance to the grassy area with Mew.
+
+</details>
+
+<details>
+<summary>'Deoxys resets' and 'Deoxys runaways'</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/deoxys.png" width="400" />
+
+For both bot modes, start the bot in front of the triangle on Birth Island. If the puzzle is solved already and the last save is on the tile in front of the red triangle in its final position, set `deoxys_puzzle_solved` to **true** in the config file. In `Deoxys resets`, the bot will attempt to complete the puzzle and save before the encounter before starting resets.
+
+`Deoxys resets` - The bot will encounter Deoxys and soft reset if not shiny.
+
+`Deoxys runaways` - The bot will attempt to complete the triangle puzzle and encounter Deoxys, flee, and re-enter Birth Island. This mode uses many precise inputs, so it's recommended that you don't use it while playing on increased speeds. If the bot makes a mistake during the puzzle, it will soft reset.
+
+</details>
+
+### Misc
+
+<details>
+<summary>Buy Premier Balls</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/premier.png" width="400" />
+
+`Buy Premier Balls` - Start the bot in any PokeMart UI with the cursor over regular Poke Balls. The bot will buy Poke Balls in quantities of 10 until the script is stopped, or there is no money left to buy batches of 10.
+
+</details>
 
 ## Wild Battles
 `manual_catch` - set **true** or **false**
