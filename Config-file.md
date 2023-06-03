@@ -25,14 +25,6 @@ Set `bot_mode` to any of the following strings, make sure to read exactly where 
 
 ***
 
-### `Fishing`
-
-<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/fishing.png" width="400" />
-
-`Fishing` - Must have a fishing rod registered, start the bot with the trainer facing water.
-
-***
-
 ### `Starters`
 
 <img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/starters.png" width="400" />
@@ -92,6 +84,14 @@ _NOTE: Emerald's RNG seed, used for generating random Pokemon, is always the sam
 
 _NOTE: This mode has been untested for some time. It may currently be broken._
 
+
+### `Fishing`
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/fishing.png" width="400" />
+
+`Fishing` - Must have a fishing rod registered, start the bot with the trainer facing water.
+
+***
 ***
 
 ## Wild Battles
