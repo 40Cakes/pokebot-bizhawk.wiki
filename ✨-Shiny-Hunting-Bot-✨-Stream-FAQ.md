@@ -146,6 +146,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 
 -  ### What is the chance of a shiny Pokémon in Emerald?
    - **1 in 8,192**
+   - There is no method to increase these odds in this game.
 
 -  ### What is the chance of a Pokémon having Pokérus?
    - **1 in 21,845**
