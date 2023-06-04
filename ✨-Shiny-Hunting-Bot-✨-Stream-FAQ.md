@@ -129,6 +129,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 -  ### Why is there a non-shiny Breloom named B?
    - When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour.
    - The same goes for names, the longer the name the longer each encounter becomes. For these reasons, a non-shiny Breloom with a single-character name is used.
+   - B is for Based.
 
 -  ### Why is the bot running around the outside of the grass like that?
    - Because it looks cool.
@@ -158,7 +159,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
    - **1 in 8,796,093,000,000**
 
 -  ### What about a shiny seedot with 6 perfect IVs?
-   - Wild Seedot actually can't be generated with perfect IVs, but if they could it'd be **1 in 879,609,300,000,000.**
+   - Wild Seedot actually can't be generated with perfect IVs on this save, but if they could it'd be **1 in 879,609,300,000,000.**
    - Note: shininess is not only based on a Pokemon PID, but also the trainer ID and secret ID - need to confirm if the above statement is true for all combinations of PIDs, TIDs and SIDs.
 
 ## Seedot F.A.Qs
