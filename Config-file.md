@@ -159,6 +159,21 @@ For both bot modes, start the bot in front of the triangle on Birth Island. If t
 
 </details>
 
+<details>
+<summary>Reporting Mode</summary>
+
+<img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/reporting_mode.png" width="600" />
+
+`Reporting` - Generates reports with data captures whenever the `trainer_info` object changes.
+
+Reports are generated into the ./reporting folder.
+
+Set `enable_input` to false in `pokebot.lua` before running this mode so you can control your character.
+
+Warning: the report captures a lot of data and can get very large if left running for too long.
+
+</details>
+
 ## Wild Battles
 `manual_catch` - set **true** or **false**
 
