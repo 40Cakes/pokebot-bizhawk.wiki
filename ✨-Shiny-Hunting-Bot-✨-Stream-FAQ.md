@@ -2,7 +2,7 @@ This page contains answers to questions frequently asked in the live chat of the
 
 **If you're on desktop, use CTRL+F to search for keywords related to your question!** For example, if you're wondering about something related to breeding, you could search 'breed' or 'egg'. Many mobile browsers also have search features in their menus.
 
-This F.A.Q. is written and maintaned by the mod Cube @fissioncube - if you spot any errors or think anything should be added, I'm the one you should ask about it!
+This F.A.Q. is written and maintaned by the moderator Cube (@fissioncube) - if you spot any errors or think anything should be added, I'm the one you should ask about it!
 
 # I have no idea what's happening!
 
@@ -16,15 +16,15 @@ This bot is attempting a **Professor Oak's Living Shiny Dex Challenge** in Poké
 
 # Helpful chat commands
 
+- `!commands` - Will link you to a full list of commands.
 - `!faq` - Will link you to this page! Feel free to use this if anyone asks a question answered here.
-- `!target` - Responds with the current shiny target and its encounter rate.
+- `!target` - Responds with the current shiny target(s) and encounter rates.
 - `!guide` - Links to the [Emerald Version Professor Oak's Challenge Guide by Mewlax](https://docs.google.com/document/d/1cn5awGNEVZx3wuv-2EsIn3e746RfH5-Spm7mnP-_PxU)
 - `!map` - Links to a [Map of Pokemon Emerald](https://pkmnmap.com/) (click on a location to view spawn rates): 
 - `!shiny_value` or `!sv` - Explains what SV means and links the [Bulbapedia page](https://bulbapedia.bulbagarden.net/wiki/Personality_value#Shininess)
 - `!download` - Links to the Github repo.
 - `!discord` - Links to [the Discord](https://discord.gg/CXQDjGSeyV)
 - `!twitter` - Links to [40 Cakes' Twitter](https://twitter.com/40_Cakes), which acts as a shiny log.
-- `!feebas` - Explains how the bot will hunt Feebas, since we get that so often.
 
 # What does X mean?
 
