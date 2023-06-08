@@ -133,10 +133,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 -  ### Why is there a non-shiny Breloom named B?
    - When a shiny Pokémon enters battle, a short sparkle animation is played. Over a long period of time, these extra seconds add up and reduce the amount of Pokémon the bot can see per hour.
    - The same goes for names, the longer the name the longer each encounter becomes. For these reasons, a non-shiny Breloom with a single-character name is used.
-   - B is for Based.
-
--  ### Why is the bot running around the outside of the grass like that?
-   - Because it looks cool.
+   - 🅱️ is for 🅱️ased. (and 🅱️isexual)
 
 -  ### Why did you move grass patches? Did the hunt change?
    - So long as the route is the same, the hunt has not changed. Sometimes the bot gets moved to another part of the route during long grinds for a change of scenery.
@@ -146,6 +143,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 
 -  ### What does it mean when an SV is highlighted purple?
    - This is just a fun little overlay easter egg to show which Pokémon are "anti-shiny", the complete opposite of a shiny. Basically anything with an SV of 65,528 - 65,535 is anti-shiny.
+   - This is not a real thing in the game - it's only on the recent encounters section of the overlay.
 
 ## Pokémon F.A.Qs
 
@@ -162,8 +160,8 @@ Answers to questions frequently asked in the live chat of the stream, please che
 -  ### What about a shiny with 6 perfect IVs?
    - **1 in 8,796,093,000,000**
 
--  ### What about a shiny seedot with 6 perfect IVs?
-   - Wild Seedot actually can't be generated with perfect IVs on this save, but if they could it'd be **1 in 879,609,300,000,000.**
+-  ### What about a shiny Seedot with 6 perfect IVs?
+   - Wild Seedot actually can't be generated with perfect IVs on this save due to how the game generates Pokémon, but if they could it'd be **1 in 879,609,300,000,000.**
 
 ## Seedot F.A.Qs
 Because it's gotten to this point.
@@ -195,5 +193,5 @@ Because it's gotten to this point.
       - Tiles change when the Trendy Phrase is changed¹, so once the bot finds a tile it'll have time to stick with it.
          - _¹ There is conflicting information online surrounding Feebas tiles changing without manually changing the Trendy Phrase. No matter when this is, it'll be fine._
 
--  ### How long is Seedot 2 going to take?
+-  ### How long is Seedot II going to take?
    - ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
