@@ -170,7 +170,8 @@ Because it's gotten to this point.
    - Seedot is a **1% encounter**. This makes the odds of a shiny Seedot **1 in 819,200**.
 
    -  ### Can't you go somewhere else where it's more common?
-      - Even if we weren't forced to hunt on this route because of the rules of the challenge, no. Seedot is a **1% encounter** in every single route in the game where it shows up. The same goes for Nuzleaf.
+      - Even if we weren't forced to hunt on this route because of the rules of the challenge, no. Seedot is a **1% encounter** in every single route in the game where it shows up. 
+      - The same goes for Nuzleaf.
 
    -  ### 🤓 What about the in-game trade Seedot?
       - DOTS is the same Pokémon every time and cannot be shiny.
@@ -178,7 +179,7 @@ Because it's gotten to this point.
       - **Data for turbo-nerds:** DOTS is a male level 4 Seedot with the PID 00000084 and a Relaxed nature. His OT is named KOBE and has a TID of 38726 and an SID of 00000 (or incomplete trainer data, which is common for NPCs in R/S/E.)
 
 -  ### How long did Seedot take?
-   - Seedot was hunted basically non-stop between **19th Feb 2023 AEST** (**20th Feb 2023 UTC**) and **8th June 2023** when it was finally found. This makes it **109 days** or **3 months 20 days** to find the first Seedot.
+   - Seedot was hunted basically non-stop between **19th Feb 2023 AEST** (**20th Feb 2023 UTC**) and **8th June 2023** (Both AEST and UTC) when it was finally found. This makes it **109 days** or **3 months 20 days** to find the first Seedot.
    - Seedot was encountered before this, but 19th Feb was when we committed to the grind.
 
 -  ### Will everything take this long?
