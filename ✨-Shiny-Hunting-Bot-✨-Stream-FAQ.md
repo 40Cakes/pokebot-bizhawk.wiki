@@ -182,10 +182,6 @@ Because it's gotten to this point.
    - Seedot was hunted basically non-stop between **19th Feb AEST** (**20th Feb 2023 UTC**) and **8th June** when it was finally found. This makes it **109 days** or **3 months 20 days** to find the first Seedot.
    - Seedot was encountered before this, but 19th Feb was when we committed to the grind.
 
--  ### Why are you hunting just the Seedot and not all the other Pokémon on other routes?
-   - After Seedot took a long while, the bot was moved over to other routes to do just that. People complained because they wanted Seedot, so now you're stuck hunting for Seedot until we get one. After we get one Seedot, we'll get the rest of the Pokémon we need before the badge and then get the last Seedot.
-   - Remember: you did this.
-
 -  ### Will everything take this long?
    - Probably not, Seedot is expected to be the single worst part of the whole challenge. 
    - Seedot has a **1% encounter rate**, and is the only Pokémon with an encounter rate this low we will need to get before we have access to breeding and can guarantee all 'encounters' will be Seedot. As we don't have bikes, running is the fastest we can move, and the repel trick will not work on Seedot.
