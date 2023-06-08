@@ -2,6 +2,8 @@ This page contains answers to questions frequently asked in the live chat of the
 
 **If you're on desktop, use CTRL+F to search for keywords related to your question!** For example, if you're wondering about something related to breeding, you could search 'breed' or 'egg'. Many mobile browsers also have search features in their menus.
 
+This F.A.Q. is written and maintaned by the mod Cube @fissioncube - if you spot any errors or think anything should be added, I'm the one you should ask about it!
+
 # I have no idea what's happening!
 
 A basic explanation of what this bot is doing is covered in [the explanation video](https://www.youtube.com/watch?v=6kA1_-FhnAQ), but if you stumbled on the livestream and have no idea what’s going on then here’s the short version.
