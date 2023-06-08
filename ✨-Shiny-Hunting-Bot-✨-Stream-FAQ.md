@@ -196,3 +196,7 @@ Because it's gotten to this point.
 
 -  ### How long is Seedot II going to take?
    - ![](https://cdn.betterttv.net/emote/5d61b1b14932b21d9c332f1b/3x.webp)
+
+***
+
+![](https://media.discordapp.net/attachments/1100303544407564318/1116392913069412422/7oondv.jpg)
