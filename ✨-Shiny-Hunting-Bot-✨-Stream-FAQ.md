@@ -1,5 +1,7 @@
 This page contains answers to questions frequently asked in the live chat of the stream, please check that your question hasn't already been answered here before asking anything. Any questions about running the bot for yourself should be asked in the `#bot-support❓` channel of [the Discord server](https://discord.com/invite/CXQDjGSeyV).
 
+**If you're on desktop, use CTRL+F to search for keywords related to your question. Eg. if you're wondering about something related to breeding, you could search 'breed' or 'egg'. Many mobile browsers also have search features in their menus.**
+
 # I have no idea what's happening!
 
 A basic explanation of what this bot is doing is covered in [the explanation video](https://www.youtube.com/watch?v=6kA1_-FhnAQ), but if you stumbled on the livestream and have no idea what’s going on then here’s the short version.
