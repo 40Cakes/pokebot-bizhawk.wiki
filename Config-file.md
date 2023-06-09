@@ -8,6 +8,13 @@ _NOTE: Emerald's RNG seed for generating random Pokemon is always the same. For 
 
 ### Random Encounters
 <details>
+<summary>Spin (default)</summary>
+
+`Spin` - Start the bot anywhere, and it will mash random directions to spin on the same tile (useful for Safari Zone and repel tricking as it doesn't use steps!)
+
+</details>
+
+<details>
 <summary>'Move between coords' and 'Move until obstructed'</summary>
 <br>
 <img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/move.png" width="400" />
