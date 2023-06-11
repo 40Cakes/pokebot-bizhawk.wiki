@@ -257,6 +257,21 @@ The types of encounters the logger should keep records of.
 
 ## Preferences
 
+`bot_instance_id` - string
+
+Use this when running multiple instances of the bot.
+
+Edit the `pokebot.lua` file and set `bot_instance_id` (at the top of the file) to the same value in `config.yml`, use a unique string per bot instance.
+
+You will need to a separate `pokebot-bizhawk` folder per bot instance, and stats will be separately tracked in their respective folders.
+
+For example, you can have 5 instances named:
+- `my_bot_1`
+- `my_bot_2`
+- `my_bot_3`
+- `my_bot_4`
+- `my_bot_5`
+
 `control_map` - dictionary
 
 The inputs corresponding to each button on BizHawk. Default values are as follows:
