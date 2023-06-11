@@ -121,7 +121,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
    - **No**. ​Some people in the Discord run the bot unthrottled, but we obey the laws of time and physics in this stream.
 
 -  ### Will the bot battle trainers and gyms by itself?
-   - **No**, these will be done manually.
+   - **No**, these will be done manually. The bot is designed to automate repetitive, grindy tasks, such as shiny hunting.
 
 -  ### Will the bot hunt event Pokémon like Latias/Latios/Mew/Etc?
    - **Yes**. The tickets and event flags will be edited into the save, and will be done at the end of the challenge.
