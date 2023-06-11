@@ -188,7 +188,10 @@ Because it's gotten to this point.
    - Seedot has a **1% encounter rate**, and is the only Pokémon with an encounter rate this low we will need to get before we have access to breeding and can guarantee all 'encounters' will be Seedot. As we don't have bikes, running is the fastest we can move, and the repel trick will not work on Seedot.
 
    -  ### 🤓 What about other 1% encounters?
-      - We will have access to breeding and bikes by then. Some of these may also work with the repel trick.
+      - The other 1% encounters in this game are: Seedot, Nuzleaf, Volbeat, Keckleon, Electrode, Magneton, Octillery, Quagsire, Tentacruel and Wailord
+         - Keckleon also has static encounters, which could be reset hunted for a 100% encounter rate.
+         - Electrode, Magneton, Octillery, Quagsire, Tentacruel and Wailord have pre-evolutions with higher encounter rates.
+      - We will have access to breeding and bikes for all 1% encounters other than Seedot. Some of these may also work with the repel trick.
 
    -  ### 🤓 What about Feebas?
       - Feebas is a **50% encounter** once you find the tile. 
