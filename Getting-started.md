@@ -6,7 +6,7 @@ Please follow this guide carefully before asking for help in the `#bot-supportâ
 First up, you will need to install a few things:
 
 ### Python
-Download and install the [latest version of Python](https://www.python.org/downloads/) (important: during the install, tick `Add python.exe to PATH`).
+Download and install the [Python 3.11](https://www.python.org/downloads/) (important: during the install, tick `Add python.exe to PATH`).
 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/pythonPATH.png)
 
@@ -43,8 +43,7 @@ Extract `pokebot-bizhawk-main.zip` into `pokebot-bizhawk`.
 
 In  the `pokebot-bizhawk` folder you just extracted and install the required Python modules using one of the following options:
 
-âš  Warning: take caution and inspect `.bat` files you've downloaded from the Internet before running!
-- Option 1: Run `requirements.bat` to automatically install the required Python modules.
+- Option 1: Double click `requirements.py` (it should open a Python window) and automatically install the required Python modules.
 - Option 2: Open a terminal in the `pokebot-bizhawk` folder and run `python.exe -m pip install -r .\requirements.txt`.
 
 ### Step 3: Modifying Config
@@ -57,4 +56,4 @@ Open the Bizhawk Lua Console (Tools > Lua Console), then go to Script > Open Scr
 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/bizhawkLuaConsole.png)
 
-Finally, start the Python script (the bot) by running `run.bat` file (or `python.exe .\bot.py` in a terminal)!
+Finally, start the bot by double clicking `bot.py` file to launch Python (or run `python.exe .\bot.py` in a terminal)!
