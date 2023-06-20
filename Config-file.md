@@ -15,14 +15,14 @@ _NOTE: Emerald's RNG seed for generating random Pokemon is always the same. For 
 </details>
 
 <details>
-<summary>'Move between coords' and 'Move until obstructed'</summary>
+<summary>'coords' and 'bonk'</summary>
 <br>
 <img src="https://github.com/40Cakes/pokebot-bizhawk/blob/main/.github/wiki/images/move.png" width="400" />
 
-`Move between coords` - Run between 2 different x,y coords. Set `pos1` and `pos2` in the `coords` field below `bot_mode` to specify the two positions it should run between.
+`coords` - Run between 2 different x,y coords. Set `pos1` and `pos2` in the `coords` field below `bot_mode` to specify the two positions it should run between.
 (You can use `view_coords.lua` Bizhawk script in `pokebot-bizhawk` to display your current coords on-screen).
 
-`Move until obstructed` - The bot will run back and forth either Up/Down or Left/Right specified by either `Horizontal` or `Vertical` in the `direction` option.
+`bonk` - The bot will run back and forth until it bonks a wall, either Up/Down or Left/Right specified by either `Horizontal` or `Vertical` in the `direction` option.
 
 </details>
 
@@ -242,6 +242,22 @@ The types of encounters the logger should keep records of.
 
 ## Preferences
 
+User interface options:
+
+`ui`
+- `enable` true/false
+- `width` 1280 - width of UI window
+- `height` 720 - height of UI window
+
+Web server options (this must be enabled for the UI to work):
+
+If you opt to disable the UI in the config above, you can still run the web server and access the dashboard in a browser of your choice at http://`ip`:`port`/dashboard
+
+`server`
+- `enable` true/false
+- `ip` 127.0.0.1 - IP to listen on, only change this if you know what you're doing
+- `port` 8888 - port to listen on. NOTE: port must be unique for each instance of the bot you run!
+
 `bot_instance_id` - string
 
 Use this when running multiple instances of the bot.
@@ -256,27 +272,6 @@ For example, you can have 5 instances named:
 - `my_bot_3`
 - `my_bot_4`
 - `my_bot_5`
-
-`control_map` - dictionary
-
-The inputs corresponding to each button on BizHawk. Default values are as follows:
-```
-control_map:
-  a: x
-  b: z
-  l: w
-  r: e
-  up: up
-  down: down
-  right: right
-  left: left
-  select: space
-  start: enter
-  emu_screenshot: f12
-  emu_reset_combo:
-  - ctrl
-  - r
-```
 
 `banned_moves` - list
 
