@@ -175,13 +175,9 @@ When your desired Pokemon is encountered, the script will pause, allowing you to
 
 The bot will attempt to use the move Spore before throwing Pokeballs. If your lead Pokemon doesn't have the move, this option will do nothing.
 
-`catch` - list
+`catch_shinies` - set **true** or **false**
 
-Desired traits for the type of Pokemon you want to catch. You can add any number of options to the list at a time. Possible options are:
-* shinies (The bot will catch Shiny Pokemon)
-* perfect_ivs (The bot will catch Pokemon with 31 in all IVs)
-* good_ivs (The bot will catch Pokemon with 25 or more in each IV)
-* all (The bot will catch every Pokemon encountered)
+If set to true, the bot will catch shiny Pokemon.
 
 `battle_others` - set **true** or **false**
 
