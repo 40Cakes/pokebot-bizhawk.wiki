@@ -241,7 +241,7 @@ The types of encounters the logger should keep records of.
 User interface options:
 
 `ui`
-- `enable` true/false
+- `enable` set **true** or **false**
 - `width` 1280 - width of UI window
 - `height` 720 - height of UI window
 
@@ -250,7 +250,7 @@ Web server options (this must be enabled for the UI to work):
 If you opt to disable the UI in the config above, you can still run the web server and access the dashboard in a browser of your choice at http://`ip`:`port`/dashboard
 
 `server`
-- `enable` true/false
+- `enable` set **true** or **false**
 - `ip` 127.0.0.1 - IP to listen on, only change this if you know what you're doing
 - `port` 8888 - port to listen on. NOTE: port must be unique for each instance of the bot you run!
 
