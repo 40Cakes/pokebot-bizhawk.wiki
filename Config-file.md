@@ -82,6 +82,11 @@ _NOTE: This mode has been untested for some time. It may currently be broken._
 
 `Castform` - Castform soft resets. Place the trainer facing the scientist in the Weather Institute and SAVE before starting the bot. The script will stop once a shiny Castform is received.
 
+**Important note**:
+If you have any space in your party _or_ your PC, the Castform will be given to you instantly after the battle.  
+You must fill your PC/Party with junk Pokemon using PKHex, battle, then save afterwards. Release/Delete one Pokemon from your party, and then you can run the script. 
+If the bot states that you need to face the scientist, please report the coordinates and screenshot in the discord.
+
 </details>
 
 <details>
