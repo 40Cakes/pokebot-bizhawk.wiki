@@ -26,37 +26,38 @@ With this option enabled, if you right click on a user or role, you'll see a new
 
 ![obraz](https://github.com/40Cakes/pokebot-bizhawk/assets/27410260/27907629-3034-44a7-8fac-7857b93e3acb)
 
-Once you have the IDs, it's time to configure the bot to use them. 
-An example configuration is below
+Once you have the IDs, it's time to configure the bot to use them.     
+An example configuration is below    
 ![image](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/618c42c9-1c9d-46d4-9cf4-f854160254c8)
 
-In the config, find the section headed `# Discord Webhook settings`
+In the config, find the section headed `# Discord Webhook settings`    
 The first setting is `rich_presence:` - this will show a section on your profile with your current encounter information, and how long the bot has been running.
 
 
-To receive _any_ webhook messages, `messages: ` needs to be set to true
-Your main webhook URL goes below this.
-`iv_format` has two options, `basic`, and `formatted` - both of these are shown below.
-On the left, you see `basic`, and on the right `formatted`
+To receive _any_ webhook messages, `messages: ` needs to be set to true    
+Your main webhook URL goes below this.    
+`iv_format` has two options, `basic`, and `formatted` - both of these are shown below.    
+On the left, you see `basic`, and on the right `formatted`    
 ![IVs](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/b1089cfb-8065-433b-b28b-fac83550cee3)
 
 
-The next section of the config has various settings for which notifications you want to receive.
-`shiny_pokemon_encounter:` will trigger each time you encounter a shiny Pokémon.
-`pokemon_encounter_milestones:` will trigger at regular intervals (e.g. "Achieved 10,000 total Seedot encounters!")
-`shiny_pokemon_encounter_milestones:` will trigger at regular intervals for how many of each species you have shiny (e.g. "Achieved 5 total shiny Seedot encounters")
-`total_encounter_milestones:` will trigger to notify you of total encounter milestones (surprisingly!) (e.g. Achieved 150,000 total encounters!")
-`phase_summary:` triggers at regular intervals, by default it will first trigger when you're 8,192 encounters in (the shiny rate), and after that every 5,000 encounters. This gives a summary of IV sum records, SV records, Pokémon streaks and more.
+The next section of the config has various settings for which notifications you want to receive.    
+`shiny_pokemon_encounter:` will trigger each time you encounter a shiny Pokémon.    
+`pokemon_encounter_milestones:` will trigger at regular intervals (e.g. "Achieved 10,000 total Seedot encounters!")    
+`shiny_pokemon_encounter_milestones:` will trigger at regular intervals for how many of each species you have shiny (e.g. "Achieved 5 total shiny Seedot encounters")    
+`total_encounter_milestones:` will trigger to notify you of total encounter milestones (surprisingly!) (e.g. Achieved 150,000 total encounters!")    
+`phase_summary:` triggers at regular intervals, by default it will first trigger when you're 8,192 encounters in (the shiny rate), and after that every 5,000 encounters. This gives a summary of IV sum records, SV records, Pokémon streaks and more.    
 
-All of the above settings for webhooks have the same configuration:
-`enable:` either `true` or `false` - If it's set to false, you won't receive these messages
-`interval:` A number for how often to send regular encounter milestones
-`ping_mode: ` either `user` or `role` - depending on which ID you provide, this will create a pinging notification in Discord to alert you of the webhook message.
-`ping_id:` The ID you found in the section above that will be pinged
-`#webhook_url:` If you want shinies and encounter milestones to go to different discord channels, or even different servers, you can specify the webhook URL for each notification type.
-**Note**: By default, this is disabled by the `#`. If you're configuring multiple channels, change this to `webhook_url:` instead of `#webhook_url:`
+All of the above settings for webhooks have the same configuration:    
+`enable:` either `true` or `false` - If it's set to false, you won't receive these messages    
+`interval:` A number for how often to send regular encounter milestones    
+`ping_mode: ` either `user` or `role` - depending on which ID you provide, this will create a pinging notification in Discord to alert you of the webhook message.    
+`ping_id:` The ID you found in the section above that will be pinged    
+`#webhook_url:` If you want shinies and encounter milestones to go to different discord channels, or even different servers, you can specify the webhook URL for each notification type.    
+**Note**: By default, this is disabled by the `#`. If you're configuring multiple channels, change this to `webhook_url:` instead of `#webhook_url:`    
 
-If you want to test your webhook URL, you can use a website such as [this](https://disforge.com/tool/webhook-tester) to force a message to the server.
+If you want to test your webhook URL, you can use a website such as [this](https://disforge.com/tool/webhook-tester) to force a message to the server.    
 
-**VERY IMPORTANT NOTE**
-Never share your Webhook URL in any screenshots, or a pasted message in the _Bot Plays Pokémon_ Discord server. This is sensitive information and would allow other users to message your server without being there!
+**VERY IMPORTANT NOTE**    
+Never share your Webhook URL in any screenshots, or a pasted message in the _Bot Plays Pokémon_ Discord server.     
+This is sensitive information and would allow other users to message your server without being there!
