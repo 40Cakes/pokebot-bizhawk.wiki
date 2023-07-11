@@ -4,6 +4,8 @@ Editor's note: this is still a very rough draft, but it should be usable
 This page goes over the optional integration with Discord, which sends notifications of Shiny Pokémon to a Discord channel via a webhook.
 If you want to use this, make sure you have a Discord account and a server you own, this page assumes you've already got a Discord server ready to go.
 
+## Generate Webhook URL
+
 First of all, you need to create a webhook from within your Server's Settings:
 ![obraz](https://github.com/40Cakes/pokebot-bizhawk/assets/27410260/985d6a0f-cd61-4e09-a213-2ef5d2d2da48)
 
@@ -18,6 +20,8 @@ Now, open `config.yaml` from the bot's directory in a text editor of choice and 
 
 ![obraz](https://github.com/40Cakes/pokebot-bizhawk/assets/27410260/d8000120-cb15-4a14-a2c2-f045318d565a)
 
+## Find your User / Role ID
+
 If you want to be mentioned for the alerts, you need to enable Developer Mode within Discord.
 
 ![obraz](https://github.com/40Cakes/pokebot-bizhawk/assets/27410260/5e62016e-9249-4e71-bc3f-cb23ab7dabe9)
@@ -26,6 +30,7 @@ With this option enabled, if you right click on a user or role, you'll see a new
 
 ![obraz](https://github.com/40Cakes/pokebot-bizhawk/assets/27410260/27907629-3034-44a7-8fac-7857b93e3acb)
 
+## Webhook Configuration in config.yml
 Once you have the IDs, it's time to configure the bot to use them.     
 An example configuration is below    
 ![image](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/618c42c9-1c9d-46d4-9cf4-f854160254c8)
