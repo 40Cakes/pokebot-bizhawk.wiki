@@ -36,7 +36,7 @@ An example configuration is below
 ![image](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/618c42c9-1c9d-46d4-9cf4-f854160254c8)
 
 In the config, find the section headed `# Discord Webhook settings`    
-The first setting is `rich_presence:` - this will show a section on your profile with your current encounter information, and how long the bot has been running.
+The first setting is `rich_presence:` - this will show a section on your profile with your current encounter information, and how long the bot has been running.    
 ![image](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/a56a9b77-0ae6-43b8-8bfd-452202780ee5)
 
 
