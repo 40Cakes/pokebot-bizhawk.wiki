@@ -104,7 +104,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 
 -  ### Will the bot use the repel trick?
    - **Yes**, where possible.
-   - The code for repel tricking is currently WIP and only works with acro bike bunny hops, so until a workaround is found or we get to bikes, we can't repel trick.
+   - Repel tricking works with both `spin` and `bunny hop` bot modes, so we can either bunny hop on the Acro bike, or spin on the spot. Neither of these uses up steps. We won't encounter any Pokemon of a lower level than our lead - for example Poochyena on Route 116 at level 7 will increase the odds to encounter Abras.
 
 -  ### Will the bot use breeding to hunt Pokémon with low encounter rates?
    - **Yes**. A poll will be made for each Pokémon so viewers can decide which Pokémon they would like to see hunted through breeding, and which should be hunted through Random Encounter.
