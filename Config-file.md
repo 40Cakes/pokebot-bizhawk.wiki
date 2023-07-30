@@ -215,6 +215,9 @@ If set to `true`, the bot will catch shiny Pokemon.
 `battle` - set **true** or **false**     
 If set to true, the bot will attempt to KO any Pokemon that it chooses not to catch by the rules set above. This must be `true` if using pickup otherwise the ability will not activate.
 
+`auto_stop` - set **true** or **false**    
+If set to `true`, the bot will stop when you run out of Pokeballs. 
+
 `pokeball_priority` - list     
 
 The order in which Pokeballs should be used, starting by highest priority. The bot will attempt to use the first item in the list, trying the next item down until it eventually finds a ball it can use or runs out of choices. Possible options are:
