@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE**
+> This section is only required if you're running on Windows Server, Windows N edition, or another Cloud Service.
 
 Since Windows Server and Windows N are both missing key components used to automate the bot and is likely remote to your personal computer, we’ll need to do a few extra steps. Follow [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started) until you get to Step 3 (don’t do step 3 just yet), then return here.
 
