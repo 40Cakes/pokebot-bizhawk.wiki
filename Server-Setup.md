@@ -3,7 +3,7 @@
 
 Since Windows Server and Windows N are both missing key components used to automate the bot and is likely remote to your personal computer, we’ll need to do a few extra steps. Follow [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started) until you get to Step 3 (don’t do step 3 just yet), then return here.
 
-If you’re using Windows Server, start with [Step 1](https://github.com/40Cakes/pokebot-bizhawk/wiki/Server-Setup#step-1-installing-windows-desktop-experience-for-windows-server) regardless if you’re local or remote. If you’re using Windows N, just grab and install [Media Feature Pack for N versions of Windows 10](https://www.microsoft.com/en-us/software-download/mediafeaturepack) from Microsoft directly, then continue on from Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config). Both are necessary for their respective Windows versions, as they contain window capture features not installed by default.
+If you’re using Windows Server, start with [Step 1](https://github.com/40Cakes/pokebot-bizhawk/wiki/Server-Setup#step-1-installing-windows-desktop-experience-for-windows-server) regardless if you’re local or remote. If you’re using Windows N, just grab and install [Media Feature Pack for N versions of Windows 10](https://www.microsoft.com/en-us/software-download/mediafeaturepack) from Microsoft directly, then continue on from Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config). Both are necessary for their respective Windows versions, as they contain window capture features required by OpenCV that are not installed by default.
 
 ### Step 1: Installing “Windows Desktop Experience” for Windows Server
 Windows Desktop Experience
@@ -16,10 +16,10 @@ Click “Server Selection” this will enable “Features”. Click “Features�
 
 Open the “User Interfaces and Infrastructure” subfolder and tick the box next to “Desktop Experience”
 
-Wait until complete, Windows will ask to reboot. After rebooting, continue to Step 5.
+Wait until complete, Windows will ask to reboot. After rebooting, continue to Step 2.
 
 ### Step 2: Setting up remote dashboard
-If you’re going to keep your server hooked up to a monitor, logged in locally, and are running an up to date installation of “Windows Server 2019” or newer, you can skip down to step [xxxxx], followed by doing Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config) and the bot should be ready for action! Otherwise, due to issues with page formatting, and MSHTML (Internet Explorer’s in-application page render engine), I recommend following on from here.
+If you’re going to keep your server hooked up to a monitor, logged in locally, and are running an up to date installation of “Windows Server 2019” or newer, you can skip to Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config) and the bot should be ready for action! Otherwise, due to issues with page formatting, and MSHTML (Internet Explorer’s in-application page render engine), I recommend following on from here.
 
 Open config.yml in a text editor and scroll down until you see the following
 
