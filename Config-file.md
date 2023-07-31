@@ -64,8 +64,8 @@ Must have a fishing rod registered, start the bot with the trainer facing water.
 </details>
 <details>
 <summary>Petalburg Loop</summary>
-![image](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/8d01dcaa-5f84-407f-9803-b450c7023c85)
 
+![TutPetalburgLoop](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/e78c0ccc-7b70-4af6-a6b3-d1f70e32e4ed)    
 
 `petalburg loop`     
 This is a bit of a beta method which will heal at Petalburg Poke center when the lead pokemon is low health.
