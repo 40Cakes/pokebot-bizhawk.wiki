@@ -1,176 +1,59 @@
+This page will walk you through how to set up your own instance of a `pokebot-bizhawk`.
 
-## Setting up the bot on Windows Server, Windows N, and/or other cloud services
+Please follow this guide carefully before asking for help in the `#bot-support❓` channel. If you do need help, please provide a clear and concise description of your issues, along with any screenshots and error logs.
 
-Since Windows Server and Windows N are both missing key components used to automate the bot and is likely remote to your personal computer, we'll need to do a few extra steps. Follow [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started) until you get to Step 3 \(don't do step 3 just yet\), then return here.
+## Step 1: Installing Requirements
+First up, you will need to install a few things:
 
-If you're using Windows Server, start with [Step 4](https://github.com/40Cakes/pokebot-bizhawk/wiki/Server-Setup#step-4-installing-windows-desktop-experience-for-windows-server) regardless if you're local or remote. If you're using Windows N, just grab and install [Media Feature Pack for N versions of Windows 10](https://www.microsoft.com/en-us/software-download/mediafeaturepack) from Microsoft directly, then continue on from Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config). Both are necessary for their respective Windows versions, as they contain window capture features not installed by default.
+### Python
+Download and install the [Python 3.11](https://www.python.org/downloads/) (important: during the install, tick `Add python.exe to PATH`).
 
-### Step 1: Installing "Windows Desktop Experience" for Windows Server
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/pythonPATH.png)
 
-Windows Desktop Experience 
+### Bizhawk (Emulator)
+Download and install [Bizhawk prereqs](https://github.com/TASEmulators/BizHawk-Prereqs/releases), under Assets > `bizhawk_prereqs_vx.x.x.zip ` (this includes .NET and other frameworks for Bizhawk to run).
 
-From the Control Panel, select "Programs and Features"
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/bizhawkPrereqs.png)
 
-1. Select "Turn windows features on or off" on the left-hand side
+Download and extract [Bizhawk (emulator) **2.9** ](https://github.com/TASEmulators/BizHawk/releases/tag/2.9) (extract this somewhere you will remember, your save data will saved in `GBA/SaveRAM` so make sure you back it up if you ever upgrade Bizhawk).
 
-2. Click "Server Selection" this will enable "Features". Click "Features"
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/bizhawkDownload.png)
 
-3. Open the "User Interfaces and Infrastructure" subfolder and tick the box next to "Desktop Experience"
+Run `EmuHawk.exe` to launch Bizhawk.
 
-4. Wait until complete, Windows will ask to reboot. After rebooting, continue to Step 5.
+Load up and start a supported game (bring you own ROM, please do not ask anyone in Discord for them).
 
-### Step 2: Setting up remote dashboard
+#### Recommended Bizhawk Settings
+Config > Hotkeys > Tools > Change the keybind for "Lua Console" (I just use the `L` key for Lua).
 
-If you're going to keep your server hooked up to a monitor, logged in locally, and are running an up to date installation of "Windows Server 2019" or newer, you can skip to Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config) and the bot should be ready for action! Otherwise, due to issues with page formatting, and MSHTML \(Internet Explorer's in-application page render engine\), I recommend following on from here.
+Config > Customize... > Untick `Pause when menu activated`, also tick `Run in background`.
 
-Open `config.yml` in a text editor and scroll down until you see the following
-```
-    # User Interface config
-    ui:
-      enable: true
-      width: 1280
-      height: 720
-    
-    # Web Server config (server must be enabled for the UI to work)
-    server:
-      enable: true
-      ip: 127.0.0.1
-      port: 8888 # The server port must be unique for each instance of the bot you run
-```
+Tools > Lua Console > File > Recent Scripts > Tick `Autoload Script` (this saves a lot of clicking if you're constantly restarting the Lua script in Bizhawk).
 
-You'll want to disable the User Interface, set the listening IP to 0.0.0.0 so the dashboard will be available remotely, and if port 8888 is in use for something else, increase the port number. The end result will look something like this.
+To display gamepad inputs on-screen go to View > tick `Display Input`.
 
-```
-    # User Interface config
-    ui:
-      enable: false
-      width: 1280
-      height: 720
-    
-    # Web Server config (server must be enabled for the UI to work)
-    server:
-      enable: true
-      ip: 0.0.0.0
-      port: 8888 # The server port must be unique for each instance of the bot you run
-```
+### Step 2: Download The Bot
+Download the latest copy of the bot [here](https://github.com/40Cakes/pokebot-bizhawk/archive/refs/heads/main.zip) (optionally `git clone` this repo if you know how to use git).
 
-This will enable the bot's dashboard to be accessible from a regular web browser, but we still have to open up ports to make in accessible remotely on your network.
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/botDownload.png)
 
-### Step 3: Opening up ports
+Make a new folder called `pokebot-bizhawk`.
 
-If you're going to keep the dashboard open in a browser window on the server, this is your stepping off point, follow steps 3 and 4 from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config), run the bot with `python bot.py` and navigate to `http://127.0.0.1:8888/dashboard` with any chromium-based browser. If you're on Windows Server or remotely accessing the bot running on a Windows/Windows N installation, follow onwards. I've included some screenshots for this section to ease the difficulty a bit.
+Extract `pokebot-bizhawk-main.zip` into `pokebot-bizhawk`.
 
-1. Hit start, type `Windows Firewall with Advanced Security`, you may see `Windows Defender Firewall with Advanced Security` instead, both are the same tool. Open it.
+In  the `pokebot-bizhawk` folder you just extracted and install the required Python modules using one of the following options:
 
-2. Click `Inbound Rules` and `New Rule...`
+- Option 1: Double click `requirements.py` (it should open a Python window) and automatically install the required Python modules.
+- Option 2: Open a terminal in the `pokebot-bizhawk` folder and run `python.exe -m pip install -r .\requirements.txt`.
 
-3. Select the `Port` toggle, and click `Next`
+### Step 3: Modifying Config
+Visit [Wiki:Config file](https://github.com/40Cakes/pokebot-bizhawk/wiki/Config-file) to learn how to configure the bot to run in the desired mode (default bot mode: Starter Pokemon soft resets).
 
-4. Make sure the buttons next to `TCP` and `Specific local ports:` are toggled.
+### Step 4: Running The Bot
+Set your trainer in the correct location for the `bot_mode` you have set in `config.yml` in step 3.
 
-Type "8888" into the field next to `Specific local ports:` and click `Next`
+Open the Bizhawk Lua Console (Tools > Lua Console), then go to Script > Open Script and open `pokebot.lua` from the `pokebot-bizhawk` folder (note: you will lose control of your trainer while `pokebot.lua` is running, you can pause the Lua script at any time).
 
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/PortTut01.png)
+![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/bizhawkLuaConsole.png)
 
-5. Make sure `Allow the Connection` is ticked, then click `Next`
-
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/PortTut02.png)
-
-6. Untick `Public` to prevent potential unexpected connections in the future, but make sure `Private` and `Domain` are ticked.
-
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/PortTut03.png)
-
-7. Finaly, name the connection something descriptive like `PokeBot (Incoming)` and click Finish.
-
-![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/PortTut04.png)
-
-Now the bot should be accessible at `http\:\/\/\[SERVER IP HERE\]:8888\/dashboard` when running, replacing "\[SERVER IP HERE\]" with your server's IP.
-
-### You're done with the server-specific setup!
-
-Follow Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config)
-Setting up the bot on Windows Server, Windows N, and/or other cloud services
-Since Windows Server and Windows N are both missing key components used to automate the bot and is likely remote to your personal computer, we’ll need to do a few extra steps. Follow [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started) until you get to Step 3 (don’t do step 3 just yet), then return here.
-
-If you’re using Windows Server, start with [Step 4](https://github.com/40Cakes/pokebot-bizhawk/wiki/Server-Setup#step-4-installing-windows-desktop-experience-for-windows-server) regardless if you’re local or remote. If you’re using Windows N, just grab and install [Media Feature Pack for N versions of Windows 10](https://www.microsoft.com/en-us/software-download/mediafeaturepack) from Microsoft directly, then continue on from Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config). Both are necessary for their respective Windows versions, as they contain window capture features not installed by default.
-
-#### Step 4: Installing “Windows Desktop Experience” for Windows Server
-Windows Desktop Experience
-
-From the Control Panel, select “Programs and Features”
-
-Select “Turn windows features on or off” on the left-hand side
-
-Click “Server Selection” this will enable “Features”. Click “Features”
-
-Open the “User Interfaces and Infrastructure” subfolder and tick the box next to “Desktop Experience”
-
-Wait until complete, Windows will ask to reboot. After rebooting, continue to Step 5.
-
-### Step 5: Setting up remote dashboard
-If you’re going to keep your server hooked up to a monitor, logged in locally, and are running an up to date installation of “Windows Server 2019” or newer, you can skip down to step [xxxxx], followed by doing Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config) and the bot should be ready for action! Otherwise, due to issues with page formatting, and MSHTML (Internet Explorer’s in-application page render engine), I recommend following on from here.
-
-Open config.yml in a text editor and scroll down until you see the following
-
-```
-    # User Interface config
-    ui:
-      enable: true
-      width: 1280
-      height: 720
-    
-    # Web Server config (server must be enabled for the UI to work)
-    server:
-      enable: true
-      ip: 127.0.0.1
-      port: 8888 # The server port must be unique for each instance of the bot you run
-```
-You’ll want to disable the User Interface, set the listening IP to 0.0.0.0 so the dashboard will be available remotely, and if port 8888 is in use for something else, increase the port number. The end result will look something like this.
-```
-    # User Interface config
-    ui:
-      enable: false
-      width: 1280
-      height: 720
-    
-    # Web Server config (server must be enabled for the UI to work)
-    server:
-      enable: true
-      ip: 0.0.0.0
-      port: 8888 # The server port must be unique for each instance of the bot you run
-```
-This will enable the bot’s dashboard to be accessible from a regular web browser, but we still have to open up ports to make in accessible remotely on your network.
-
-### Step 6: Opening up ports
-If you’re going to keep the dashboard open in a browser window on the server, this is your stepping off point, follow steps 3 and 4 from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config), run the bot with python bot.py and navigate to `http://127.0.0.1:8888/dashboard` with any chromium-based browser. If you’re on Windows Server or remotely accessing the bot running on a Windows/Windows N installation, follow onwards. I’ve included some screenshots for this section to ease the difficulty a bit.
-
-Hit start, type Windows Firewall with Advanced Security, you may see Windows Defender Firewall with Advanced Security instead, both are the same tool. Open it.
-
-Click Inbound Rules and New Rule...
-
-Select the Port toggle, and click Next
-
-Make sure the buttons next to TCP and Specific local ports are toggled.
-
-Type “8888” into the field next to Specific local ports: and click Next
-![PortTut01](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/80b7c27d-a42e-4066-b7a4-027344313ac6)
-
-
-
-Make sure Allow the Connection is ticked, then click Next
-![PortTut02](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/20701f95-57ba-40fe-ba01-8948902080db)
-
-
-Untick Public to prevent potential unexpected connections in the future, but make sure Private and Domain are ticked.
-![PortTut03](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/e3bebe25-dbc1-4910-9254-3303bcf4216c)
-
-
-Finaly, name the connection something descriptive like PokeBot (Incoming) and click Finish.
-![PortTut04](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/b3b39a2c-6221-4f6e-9809-491234528ce1)
-
-
-Now the bot should be accessible at http://`SERVER_IP_HERE`:8888/dashboard when running, replacing “`SERVER_IP_HERE`” with your servers IP.
-
-You’re done with the server-specific setup!
-Follow Step 3 onwards from [Wiki:Getting Started](https://github.com/40Cakes/pokebot-bizhawk/wiki/Getting-started#step-3-modifying-config)
-
+Finally, start the bot by double clicking `bot.py` file to launch Python (or run `python.exe .\bot.py` in a terminal)!
