@@ -64,6 +64,7 @@ Must have a fishing rod registered, start the bot with the trainer facing water.
 </details>
 <details>
 <summary>Petalburg Loop</summary>
+![image](https://github.com/40Cakes/pokebot-bizhawk/assets/22874875/8d01dcaa-5f84-407f-9803-b450c7023c85)
 
 
 `petalburg loop`     
