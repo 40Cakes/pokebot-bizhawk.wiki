@@ -6,7 +6,7 @@ Please follow this guide carefully before asking for help in the `#bot-support‚ù
 First up, you will need to install a few things:
 
 ### Python
-Download and install the [Python 3.11](https://www.python.org/downloads/) (important: during the install, tick `Add python.exe to PATH`).
+Download and install the [Python 3.11](https://www.python.org/downloads/release/python-3110/) (important: during the install, tick `Add python.exe to PATH`).
 
 ![](https://raw.githubusercontent.com/40Cakes/pokebot-bizhawk/main/.github/wiki/images/pythonPATH.png)
 
