@@ -1,8 +1,9 @@
-This page contains answers to questions frequently asked in the live chat of the stream, please check that your question hasn't already been answered here before asking anything. Any questions about running the bot for yourself should be asked in the `#bot-support❓` channel of [the Discord server](https://discord.com/invite/CXQDjGSeyV).
+This page contains answers to questions frequently asked in the live chat of the stream, please check that your question hasn't already been answered here before asking anything. Any questions about running the bot for yourself should ideally be asked in the `#bot-support❓` channel of [the Discord server](https://discord.com/invite/CXQDjGSeyV).
 
 **If you're on desktop, use CTRL+F to search for keywords related to your question!** For example, if you're wondering about something related to breeding, you could search 'breed' or 'egg'. Many mobile browsers also have search features in their menus.
 
-This F.A.Q. is written and maintaned by the moderator Cube (@fissioncube) - if you spot any errors or think anything should be added, I'm the one you should ask about it! (Author's Note: I started at art college this year, might not be around as often. If I'm not in chat to tell me about FAQ related issues then I am in the Discord server and have the same username there.)
+This F.A.Q. is written and maintaned by the moderator Cube (@fissioncube) - if you spot any errors or think anything should be added, I'm the one you should ask about it! 
+(Author's Note: I started at art college this year, might not be around as often. If I'm not in chat to tell me about FAQ related issues, my Discord username is the same and I'm in the server.)
 
 # I have no idea what's happening!
 
@@ -12,7 +13,7 @@ This bot is attempting a **Professor Oak's Living Shiny Dex Challenge** in Poké
 - The **Professor Oak's Challenge** requires you to obtain one of every single Pokémon available to you before you can fight the next Gym leader(/the League) and continue with the game. This means catching one of each Pokémon available and evolving it as far as it can go - Pokémon that require items to evolve that we can’t get yet will be evolved as soon as the item becomes available.
 - A **Living Dex** means having one of every single Pokémon in your boxes - if a Pokémon can evolve, you will need one of each. For example, you will need 3 Ralts: one to stay as a Ralts, one to evolve into a Kirlia, and a third and final one to evolve into a Gardevoir. _(Gallade doesn’t exist in Gen III, before anyone asks)_ 
 - As this is a **Shiny Dex**, every single one of these Pokémon also has to be **shiny**. A **shiny Pokémon** is a rare version of a Pokémon with different colours than normal and a special sparkling animation when sent into battle. 
-  - **In Emerald, there is a 1 in 8,192 chance for a Pokémon to be shiny.**
+  - **In Emerald, there is a 1 in 8,192 chance for a Pokémon to be shiny.** These odds cannot be boosted in Gen 3.
 
 # Helpful chat commands
 
@@ -71,7 +72,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 
   - ### What if the bot runs out of box space? / What will you do with the extra shinies?
     - Extra Pokémon in boxes will be transferred to another save file via save editing once the boxes start to get full. 
-    - What happens to them after that is undecided.
+    - What happens to them after that is undecided, however they may be transferred to newer games and wonder traded away.
 
    - ### What if the bot runs out of Pokéballs?
      - The bot has thousands of Pokéballs, that won't be a problem
@@ -85,7 +86,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
      - The bot waits for a new, untested frame when resetting for shiny starters.
 
    - ### How does the bot hunt for static encounters, like Rayquaza?
-     - The bot uses the run away method that shiny hunters use. Examples of the bot doing this can be found in the `#running-examples` channel of [the Discord](https://discord.com/invite/CXQDjGSeyV).
+     - The bot uses the run away method that shiny hunters use.
 
    - ### How does the bot hunt for Feebas? Will it pull the tiles from memory?
      - The bot will search for Feebas tiles, as if it were a person using no external tools to check tiles.
@@ -97,7 +98,7 @@ Answers to questions frequently asked in the live chat of the stream, please che
 
 - ### Will the bot use trades? / Will the bot do trade evolutions?
   - **No**. The bot will be using a single Emerald version only.
-  - This means all trade evolutions and version exclusives not present in Emerald are not a part of the challenge.
+  - This means all trade evolutions, other starters and version exclusives not present in Emerald are _not_ a part of the challenge.
 
 - ### Will the bot use RNG Manipulation?
   - **No**. 
