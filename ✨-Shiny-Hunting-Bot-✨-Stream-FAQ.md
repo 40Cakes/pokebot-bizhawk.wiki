@@ -2,7 +2,7 @@ This page contains answers to questions frequently asked in the live chat of the
 
 **If you're on desktop, use CTRL+F to search for keywords related to your question!** For example, if you're wondering about something related to breeding, you could search 'breed' or 'egg'. Many mobile browsers also have search features in their menus.
 
-This F.A.Q. is written and maintaned by the moderator Cube (@fissioncube) - if you spot any errors or think anything should be added, I'm the one you should ask about it!
+This F.A.Q. is written and maintaned by the moderator Cube (@fissioncube) - if you spot any errors or think anything should be added, I'm the one you should ask about it! (Author's Note: I started at art college this year, might not be around as often. If I'm not in chat to tell me about FAQ related issues then I am in the Discord server and have the same username there.)
 
 # I have no idea what's happening!
 
